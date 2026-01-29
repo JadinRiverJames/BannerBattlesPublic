@@ -1,0 +1,12 @@
+healing.png
+	size: 1336, 3064
+	filter: Linear, Linear
+images/HealingFX_1
+	bounds: 3, 2035, 1329, 1023
+	offsets: 3, 3, 1335, 1027
+images/HealingFX_2
+	bounds: 3, 3, 1329, 1006
+	offsets: 3, 3, 1335, 1011
+images/HealingFX_3
+	bounds: 3, 1012, 1329, 1020
+	offsets: 3, 3, 1335, 1025

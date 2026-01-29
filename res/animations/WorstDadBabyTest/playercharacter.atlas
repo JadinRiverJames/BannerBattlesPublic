@@ -1,0 +1,2167 @@
+playercharacter.png
+	size: 4096, 1464
+	filter: Linear, Linear
+	scale: 0.5
+100_buttons/vfx/blue_button
+	bounds: 2464, 442, 97, 94
+100_buttons/vfx/electrocute/electricity_sparks1
+	bounds: 498, 183, 62, 79
+	rotate: 90
+100_buttons/vfx/electrocute/electricity_sparks2
+	bounds: 3319, 345, 63, 35
+100_buttons/vfx/electrocute/electricity_sparks3
+	bounds: 2176, 130, 74, 46
+100_buttons/vfx/electrocute/electrocute_aura1
+	bounds: 3137, 1241, 195, 215
+	offsets: 1, 1, 197, 217
+100_buttons/vfx/electrocute/electrocute_aura2
+	bounds: 2692, 1246, 210, 209
+	offsets: 1, 1, 212, 211
+	rotate: 90
+100_buttons/vfx/feathers1
+	bounds: 2411, 13, 29, 31
+100_buttons/vfx/feathers2
+	bounds: 2305, 770, 25, 35
+100_buttons/vfx/feathers3
+	bounds: 1307, 11, 40, 27
+100_buttons/vfx/red_button
+	bounds: 1344, 455, 97, 94
+	rotate: 90
+100_buttons/vfx/smoke_particle
+	bounds: 2767, 345, 47, 46
+	offsets: 1, 1, 49, 49
+100_buttons/vfx/smoke_particle2
+	bounds: 1308, 83, 40, 36
+	offsets: 1, 2, 42, 39
+100_buttons/vfx/smoke_particle3
+	bounds: 1830, 9, 27, 31
+	offsets: 1, 1, 31, 33
+	rotate: 90
+100_buttons/vfx/weapon_swings/swipe333
+	bounds: 3774, 1104, 150, 311
+	rotate: 90
+100_buttons/vfx/yellow_button
+	bounds: 1995, 461, 97, 94
+100_buttons/weapons/balloon_sword
+	bounds: 1959, 561, 63, 154
+	rotate: 90
+100_buttons/weapons/beam_sabre
+	bounds: 4067, 988, 23, 150
+	offsets: 0, 0, 24, 150
+100_buttons/weapons/beehive_launcher
+	bounds: 1041, 1072, 189, 122
+100_buttons/weapons/cactus_sword
+	bounds: 1339, 840, 89, 150
+	rotate: 90
+100_buttons/weapons/chicken
+	bounds: 815, 785, 78, 156
+	rotate: 90
+100_buttons/weapons/disco_ball_shooter
+	bounds: 2105, 1049, 151, 132
+100_buttons/weapons/finger_gun
+	bounds: 1987, 632, 45, 43
+100_buttons/weapons/foam_hand
+	bounds: 3875, 288, 79, 95
+100_buttons/weapons/gun
+	bounds: 1088, 157, 72, 65
+2.0.1_additions/eyes/crying/lid_watery_L
+	bounds: 321, 789, 62, 49
+2.0.1_additions/eyes/crying/lid_watery_R
+	bounds: 1147, 490, 69, 34
+2.0.1_additions/eyes/crying/lighteye_watery_L
+	bounds: 3116, 605, 62, 40
+2.0.1_additions/eyes/crying/lighteye_watery_R
+	bounds: 3116, 605, 62, 40
+2.0.1_additions/eyes/crying/tear_watery_L
+	bounds: 2937, 378, 41, 29
+2.0.1_additions/eyes/crying/tear_watery_R
+	bounds: 1639, 9, 33, 27
+2.0.1_additions/eyes/lid_rage_L
+	bounds: 2756, 251, 82, 81
+2.0.1_additions/eyes/lid_rage_R
+	bounds: 4009, 797, 80, 81
+2.0.1_additions/mouths/mouth_cheesy_grin
+	bounds: 3087, 332, 119, 65
+2.0.1_additions/mouths/mouth_closed_teeth_pain
+	bounds: 3543, 1428, 64, 28
+2.0.1_additions/mouths/mouth_concentration
+	bounds: 3007, 140, 95, 36
+2.0.1_additions/mouths/mouth_grimace
+	bounds: 1426, 146, 102, 40
+2.0.1_additions/mouths/mouth_open_scream1
+	bounds: 1032, 531, 60, 30
+2.0.1_additions/mouths/mouth_open_scream2
+	bounds: 2573, 504, 54, 38
+2.0.1_additions/mouths/mouth_rage
+	bounds: 3627, 247, 126, 46
+2.0.1_additions/mouths/mouth_slack_jawed
+	bounds: 1920, 803, 74, 54
+2.0.1_additions/mouths/mouth_smug
+	bounds: 2060, 148, 110, 37
+	offsets: 0, 1, 110, 38
+2.0.1_additions/mouths/mouth_starstruck
+	bounds: 3049, 258, 92, 68
+2.0.1_additions/mouths/punched_mouth
+	bounds: 655, 291, 123, 58
+2.0.1_additions/puffy_cheek
+	bounds: 919, 167, 68, 69
+	rotate: 90
+2.0.1_additions/revolver spin
+	bounds: 1065, 104, 51, 47
+EMOTE_VFX/golden_aura/aura_1
+	bounds: 1703, 1201, 227, 255
+EMOTE_VFX/golden_aura/aura_2
+	bounds: 748, 1200, 236, 256
+EMOTE_VFX/golden_aura/aura_3
+	bounds: 1230, 1200, 234, 256
+EMOTE_VFX/golden_aura/shock_A
+	bounds: 1328, 125, 66, 51
+	offsets: 1, 1, 68, 53
+EMOTE_VFX/golden_aura/shock_B
+	bounds: 2794, 202, 44, 43
+	offsets: 1, 1, 46, 45
+EMOTE_VFX/golden_aura/shock_C
+	bounds: 1534, 119, 66, 48
+	offsets: 1, 1, 68, 50
+EMOTE_VFX/golden_aura/shock_D
+	bounds: 2896, 523, 64, 38
+	offsets: 1, 1, 66, 40
+EMOTE_VFX/golden_aura/shock_E
+	bounds: 257, 169, 92, 50
+	offsets: 1, 1, 94, 52
+EMOTE_VFX/golden_aura/shock_F
+	bounds: 2574, 102, 51, 32
+	offsets: 1, 1, 53, 34
+EMOTE_VFX/heart  3
+	bounds: 2856, 125, 63, 56
+EMOTE_VFX/poop/poop_fall
+	bounds: 1470, 1042, 153, 176
+	rotate: 90
+EMOTE_VFX/poop/poop_land
+	bounds: 2892, 1051, 175, 156
+EMOTE_VFX/poop/poop_particle1
+	bounds: 4047, 219, 47, 41
+	rotate: 90
+EMOTE_VFX/poop/poop_particle2
+	bounds: 2844, 255, 84, 69
+EMOTE_VFX/poop/poop_particle3
+	bounds: 1468, 269, 94, 73
+EMOTE_VFX/teleport/back shadow
+	bounds: 186, 892, 123, 123
+	offsets: 13, 12, 150, 148
+EMOTE_VFX/teleport/kanji1
+	bounds: 4059, 79, 29, 41
+EMOTE_VFX/teleport/kanji2
+	bounds: 1147, 880, 43, 53
+EMOTE_VFX/teleport/teleport cloud1
+	bounds: 4044, 924, 43, 58
+EMOTE_VFX/teleport/teleport cloud2
+	bounds: 2801, 700, 31, 31
+	offsets: 1, 1, 33, 33
+EMOTE_VFX/teleport/teleport cloud3
+	bounds: 4050, 741, 38, 50
+EMOTE_VFX/teleport/teleport cloud4
+	bounds: 759, 125, 62, 55
+	offsets: 0, 1, 63, 57
+EMOTE_VFX/ultra_instinct_aura/aura_1
+	bounds: 1470, 1201, 227, 255
+EMOTE_VFX/ultra_instinct_aura/aura_2
+	bounds: 506, 1200, 236, 256
+EMOTE_VFX/ultra_instinct_aura/aura_3
+	bounds: 990, 1200, 234, 256
+base_colours/crewchsia/body_base
+	bounds: 1550, 335, 92, 111
+	offsets: 42, 31, 179, 180
+	rotate: 90
+base_colours/crewchsia/eyeball_L
+	bounds: 3968, 94, 40, 42
+	offsets: 1, 0, 42, 42
+	rotate: 90
+base_colours/crewchsia/eyeball_R
+	bounds: 3921, 93, 41, 41
+base_colours/crewchsia/eyelids/lid_angry
+	bounds: 2143, 12, 38, 30
+	offsets: 0, 0, 39, 30
+base_colours/crewchsia/eyelids/lid_blink
+	bounds: 3703, 110, 40, 42
+	offsets: 1, 0, 42, 42
+base_colours/crewchsia/eyelids/lid_happy
+	bounds: 739, 262, 39, 23
+	offsets: 1, 0, 41, 23
+base_colours/crewchsia/eyelids/lid_sad
+	bounds: 1936, 1202, 40, 49
+	offsets: 1, 0, 42, 49
+base_colours/crewchsia/finger_L
+	bounds: 161, 969, 19, 19
+base_colours/crewchsia/hand_L_fist
+	bounds: 3628, 62, 37, 36
+base_colours/crewchsia/hand_L_palm
+	bounds: 2631, 62, 37, 36
+base_colours/crewchsia/hand_R_fist
+	bounds: 3574, 54, 37, 35
+base_colours/crewchsia/leg_L
+	bounds: 197, 20, 33, 43
+	offsets: 18, 14, 69, 72
+base_colours/crewchsia/leg_R
+	bounds: 2395, 49, 34, 47
+	offsets: 18, 14, 69, 72
+	rotate: 90
+base_colours/crewchsia/mouth_flat
+	bounds: 3473, 975, 31, 11
+base_colours/crewchsia/mouth_sleep_closed
+	bounds: 149, 892, 18, 16
+base_colours/crewchsia/mouth_sleep_open
+	bounds: 991, 939, 52, 25
+base_colours/crewchsia/mouth_teethygrin
+	bounds: 3700, 379, 49, 22
+base_colours/crewchsia/pupil_L
+	bounds: 2550, 955, 18, 19
+	offsets: 0, 0, 19, 19
+base_colours/crewchsia/pupil_R
+	bounds: 1754, 878, 18, 18
+base_colours/crewchsia/thumb_L
+	bounds: 3543, 1401, 20, 21
+base_colours/jake/Body3
+	bounds: 3427, 102, 54, 54
+base_colours/jake/Leg L2
+	bounds: 2672, 1440, 13, 16
+	offsets: 15, 0, 54, 54
+base_colours/jake/Leg R2
+	bounds: 2377, 1441, 10, 15
+	offsets: 32, 0, 54, 54
+base_colours/jake/eyeball_L2
+	bounds: 3103, 1430, 26, 26
+	offsets: 1, 0, 27, 27
+base_colours/jake/eyeball_R2
+	bounds: 4062, 1229, 25, 25
+	offsets: 1, 0, 26, 26
+base_colours/jake/finger_L
+	bounds: 2739, 7, 34, 34
+	offsets: 0, 0, 35, 34
+	rotate: 90
+base_colours/jake/hand_L_fist
+	bounds: 3111, 174, 72, 68
+base_colours/jake/hand_L_palm
+	bounds: 2528, 187, 71, 69
+base_colours/jake/hand_R_fist
+	bounds: 1889, 155, 70, 67
+base_colours/jake/pupil_L2
+	bounds: 4072, 1265, 17, 17
+base_colours/jake/pupil_R2
+	bounds: 4072, 1288, 17, 17
+base_colours/jake/thumb_L
+	bounds: 2523, 79, 36, 39
+	rotate: 90
+hand_pointing
+	bounds: 2545, 334, 99, 79
+player_skins/006LOAD_Mod_Shop_Mechanic/hat
+	bounds: 891, 241, 101, 56
+player_skins/006LOAD_Mod_Shop_Mechanic/hat_down
+	bounds: 2209, 374, 98, 84
+player_skins/006LOAD_Mod_Shop_Mechanic/leg_L
+	bounds: 2095, 17, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/006LOAD_Mod_Shop_Mechanic/leg_R
+	bounds: 2314, 36, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/006LOAD_Mod_Shop_Mechanic/top
+	bounds: 1739, 657, 107, 124
+	offsets: 36, 14, 179, 179
+	rotate: 90
+player_skins/006LOAD_Researcher/hair
+	bounds: 813, 635, 64, 27
+player_skins/006LOAD_Researcher/head
+	bounds: 3510, 292, 113, 67
+	offsets: 37, 64, 178, 178
+player_skins/006LOAD_Researcher/leg_L
+	bounds: 936, 14, 32, 43
+	offsets: 18, 13, 68, 70
+	rotate: 90
+player_skins/006LOAD_Researcher/leg_R
+	bounds: 2269, 61, 36, 45
+	offsets: 18, 14, 68, 70
+	rotate: 90
+player_skins/006LOAD_Researcher/top
+	bounds: 2038, 629, 108, 117
+	offsets: 35, 20, 178, 178
+	rotate: 90
+player_skins/008BED_Armour/diamond/hat
+	bounds: 515, 251, 101, 58
+player_skins/008BED_Armour/diamond/hat_back
+	bounds: 354, 102, 47, 41
+player_skins/008BED_Armour/diamond/leg_L
+	bounds: 1785, 45, 36, 43
+	offsets: 16, 14, 69, 71
+	rotate: 90
+player_skins/008BED_Armour/diamond/leg_R
+	bounds: 3125, 74, 38, 46
+	offsets: 17, 14, 69, 71
+	rotate: 90
+player_skins/008BED_Armour/diamond/top
+	bounds: 1088, 628, 129, 109
+	offsets: 25, 30, 179, 179
+player_skins/008BED_Armour/iron/hat
+	bounds: 1405, 1093, 101, 58
+	rotate: 90
+player_skins/008BED_Armour/iron/hat_back
+	bounds: 1606, 103, 47, 41
+player_skins/008BED_Armour/iron/leg_L
+	bounds: 57, 47, 36, 43
+	offsets: 16, 14, 69, 71
+	rotate: 90
+player_skins/008BED_Armour/iron/leg_R
+	bounds: 3074, 74, 38, 46
+	offsets: 17, 14, 69, 71
+	rotate: 90
+player_skins/008BED_Armour/iron/top
+	bounds: 1868, 629, 129, 109
+	offsets: 25, 30, 179, 179
+player_skins/008BED_Villager/brow
+	bounds: 4001, 535, 78, 32
+player_skins/008BED_Villager/hat
+	bounds: 2613, 698, 57, 65
+player_skins/008BED_Villager/leg_L
+	bounds: 105, 45, 35, 43
+	offsets: 16, 14, 69, 71
+	rotate: 90
+player_skins/008BED_Villager/leg_R
+	bounds: 1857, 74, 38, 46
+	offsets: 17, 14, 69, 71
+	rotate: 90
+player_skins/008BED_Villager/nose
+	bounds: 2434, 1387, 23, 28
+player_skins/008BED_Villager/top
+	bounds: 2633, 493, 99, 116
+	offsets: 41, 25, 179, 179
+	rotate: 90
+player_skins/009SG_Green_Outfit/leg_L
+	bounds: 217, 67, 37, 45
+	offsets: 16, 13, 69, 71
+	rotate: 90
+player_skins/009SG_Green_Outfit/leg_R
+	bounds: 2599, 547, 36, 44
+	offsets: 18, 16, 69, 71
+player_skins/009SG_Green_Outfit/top
+	bounds: 1802, 527, 108, 113
+	offsets: 36, 24, 179, 179
+player_skins/009SG_Mask/mask
+	bounds: 318, 291, 83, 91
+	rotate: 90
+player_skins/100_Buttons_Armor/armour_lvl1/helmet_lvl1
+	bounds: 2844, 187, 80, 62
+player_skins/100_Buttons_Armor/armour_lvl1/skin_body
+	bounds: 3667, 407, 114, 112
+	offsets: 35, 28, 179, 179
+	rotate: 90
+player_skins/100_Buttons_Armor/armour_lvl2/helmet_lvl2
+	bounds: 80, 130, 74, 52
+player_skins/100_Buttons_Armor/armour_lvl2/skin_body
+	bounds: 1642, 281, 119, 75
+	offsets: 30, 19, 179, 179
+player_skins/100_Buttons_Armor/armour_lvl3/helmet_lvl3
+	bounds: 2613, 597, 109, 92
+	offsets: 2, 0, 111, 95
+player_skins/100_Buttons_Armor/armour_lvl3/skin_body
+	bounds: 3659, 297, 126, 77
+	offsets: 26, 28, 179, 179
+player_skins/Artist/glasses
+	bounds: 1865, 118, 76, 31
+player_skins/Artist/hat
+	bounds: 3345, 131, 76, 51
+player_skins/Artist/leg_L
+	bounds: 1881, 30, 34, 44
+	offsets: 18, 13, 69, 71
+	rotate: 90
+player_skins/Artist/leg_R
+	bounds: 2361, 15, 33, 44
+	offsets: 20, 15, 69, 71
+	rotate: 90
+player_skins/Artist/top
+	bounds: 3308, 543, 110, 122
+	offsets: 31, 19, 179, 179
+	rotate: 90
+player_skins/Astronaut/head
+	bounds: 2877, 779, 133, 142
+	offsets: 45, 74, 226, 226
+	rotate: 90
+player_skins/Astronaut/leg_L
+	bounds: 2792, 82, 38, 44
+	offsets: 15, 14, 69, 71
+	rotate: 90
+player_skins/Astronaut/leg_R
+	bounds: 900, 67, 37, 44
+	offsets: 17, 15, 69, 71
+	rotate: 90
+player_skins/Astronaut/pack
+	bounds: 88, 188, 70, 70
+player_skins/Astronaut/top
+	bounds: 1875, 448, 107, 115
+	offsets: 32, 27, 179, 179
+	rotate: 90
+player_skins/Ballerina/leg_L
+	bounds: 3543, 16, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Ballerina/leg_R
+	bounds: 3110, 38, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Ballerina/tiara
+	bounds: 845, 123, 68, 48
+player_skins/Ballerina/top
+	bounds: 3274, 648, 141, 114
+	offsets: 20, 27, 179, 179
+player_skins/Banana_Guy/images/top
+	bounds: 315, 952, 161, 171
+	offsets: 15, 8, 179, 179
+	rotate: 90
+player_skins/Beehive_head/beehive_head
+	bounds: 3978, 1311, 107, 145
+player_skins/Bunny_Suit/glasses
+	bounds: 1363, 786, 82, 48
+player_skins/Bunny_Suit/head
+	bounds: 1296, 955, 170, 108
+	offsets: 5, 54, 178, 178
+player_skins/Bunny_Suit/leg_claws_L
+	bounds: 3240, 80, 43, 46
+	offsets: 13, 12, 68, 70
+	rotate: 90
+player_skins/Bunny_Suit/leg_claws_R
+	bounds: 612, 81, 44, 43
+	offsets: 15, 14, 68, 70
+player_skins/Bunny_Suit/tail
+	bounds: 1936, 1429, 27, 27
+player_skins/Bunny_Suit/top
+	bounds: 3979, 413, 115, 111
+	offsets: 32, 30, 178, 178
+	rotate: 90
+player_skins/Burger_Guy/images/top
+	bounds: 1868, 862, 147, 133
+	offsets: 15, 25, 179, 179
+player_skins/Cake_100_buttons/cake
+	bounds: 1715, 886, 144, 149
+	offsets: 19, 30, 179, 179
+	rotate: 90
+player_skins/Cake_Guy/images/hat
+	bounds: 2930, 145, 63, 71
+	rotate: 90
+player_skins/Cake_Guy/images/top
+	bounds: 679, 811, 141, 132
+	offsets: 19, 5, 179, 179
+player_skins/Cardboard_Boxes/head
+	bounds: 3330, 973, 139, 145
+	offsets: 36, 59, 206, 206
+player_skins/Cardboard_Boxes/leg_L
+	bounds: 65, 83, 41, 48
+	offsets: 16, 10, 69, 71
+	rotate: 90
+player_skins/Cardboard_Boxes/leg_R
+	bounds: 661, 90, 47, 49
+	offsets: 13, 12, 69, 71
+	rotate: 90
+player_skins/Cardboard_Boxes/top
+	bounds: 3188, 574, 112, 114
+	offsets: 35, 25, 179, 179
+	rotate: 90
+player_skins/Chef/images/hat
+	bounds: 3319, 257, 84, 81
+player_skins/Chef/images/leg_L
+	bounds: 3669, 30, 36, 44
+	offsets: 14, 13, 68, 71
+	rotate: 90
+player_skins/Chef/images/leg_R
+	bounds: 3924, 20, 37, 43
+	offsets: 15, 14, 68, 71
+	rotate: 90
+player_skins/Chef/images/top
+	bounds: 239, 476, 106, 111
+	offsets: 36, 26, 179, 179
+	rotate: 90
+player_skins/Day_1/body_base
+	bounds: 6, 1120, 280, 336
+	offsets: 60, 99, 435, 435
+player_skins/Detective Skin/images/face
+	bounds: 622, 236, 111, 49
+player_skins/Detective Skin/images/hat
+	bounds: 2685, 1076, 201, 164
+player_skins/Detective Skin/images/leg_L
+	bounds: 2611, 191, 72, 84
+	offsets: 33, 28, 136, 141
+	rotate: 90
+player_skins/Detective Skin/images/leg_R
+	bounds: 1340, 180, 71, 86
+	offsets: 35, 30, 136, 141
+	rotate: 90
+player_skins/Detective Skin/images/top
+	bounds: 102, 1017, 221, 110
+	offsets: 70, 52, 357, 357
+player_skins/Doctor/leg_L
+	bounds: 489, 10, 32, 43
+	offsets: 17, 14, 68, 71
+	rotate: 90
+player_skins/Doctor/leg_R
+	bounds: 580, 10, 32, 42
+	offsets: 19, 15, 68, 71
+	rotate: 90
+player_skins/Doctor/skin_head
+	bounds: 6, 137, 68, 65
+	offsets: 8, 4, 84, 71
+player_skins/Doctor/skin_top
+	bounds: 2724, 395, 105, 114
+	offsets: 35, 27, 179, 179
+	rotate: 90
+player_skins/Dog/body_base
+	bounds: 1797, 369, 109, 105
+	offsets: 36, 32, 179, 179
+player_skins/Dog/ear_L
+	bounds: 2151, 839, 51, 62
+player_skins/Dog/ear_R
+	bounds: 919, 109, 52, 59
+	rotate: 90
+player_skins/Dog/leg_L
+	bounds: 700, 45, 34, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Dog/leg_R
+	bounds: 1940, 994, 36, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Dog/nose
+	bounds: 1392, 936, 18, 15
+player_skins/Dog/tail
+	bounds: 2256, 103, 55, 48
+	offsets: 0, 1, 55, 49
+player_skins/Dwarf/beard
+	bounds: 1231, 220, 106, 57
+player_skins/Dwarf/hat
+	bounds: 2938, 299, 105, 72
+player_skins/Engineer/helmet_hat
+	bounds: 2398, 268, 106, 63
+player_skins/Engineer/vest
+	bounds: 3884, 495, 106, 112
+	offsets: 36, 25, 179, 179
+	rotate: 90
+player_skins/Exterminator/finger_L
+	bounds: 2034, 955, 19, 18
+player_skins/Exterminator/hand_L_fist
+	bounds: 550, 83, 38, 39
+player_skins/Exterminator/hand_L_palm
+	bounds: 4050, 695, 39, 40
+player_skins/Exterminator/hand_R
+	bounds: 1354, 80, 36, 39
+player_skins/Exterminator/leg_L
+	bounds: 1505, 40, 36, 43
+	offsets: 17, 14, 69, 71
+	rotate: 90
+player_skins/Exterminator/leg_R
+	bounds: 3793, 58, 35, 45
+	offsets: 18, 15, 69, 71
+	rotate: 90
+player_skins/Exterminator/mask
+	bounds: 6, 284, 95, 77
+	rotate: 90
+player_skins/Exterminator/thumb_L
+	bounds: 3255, 968, 19, 20
+	offsets: 0, 1, 19, 21
+player_skins/Exterminator/top
+	bounds: 2317, 373, 95, 114
+	offsets: 41, 29, 179, 179
+	rotate: 90
+player_skins/FastFood_Worker/images/hat
+	bounds: 1786, 268, 85, 81
+player_skins/FastFood_Worker/images/leg_L
+	bounds: 234, 30, 36, 44
+	offsets: 14, 13, 68, 71
+	rotate: 90
+player_skins/FastFood_Worker/images/leg_R
+	bounds: 1929, 20, 37, 43
+	offsets: 15, 14, 68, 71
+	rotate: 90
+player_skins/FastFood_Worker/images/top
+	bounds: 3563, 477, 106, 111
+	offsets: 36, 26, 179, 179
+	rotate: 90
+player_skins/Fast_Sneakers/fast_sneaker_L
+	bounds: 2161, 1263, 43, 31
+	offsets: 10, 11, 68, 71
+player_skins/Fast_Sneakers/fast_sneaker_R
+	bounds: 3759, 1231, 39, 32
+	offsets: 14, 12, 68, 71
+player_skins/Feminine/cat_ear_L
+	bounds: 1621, 745, 96, 121
+	rotate: 90
+player_skins/Feminine/cat_ear_R
+	bounds: 2597, 1081, 79, 112
+player_skins/Feminine/cheek_blush
+	bounds: 1921, 743, 215, 53
+	offsets: 90, 149, 357, 357
+player_skins/Feminine/eyeball_L
+	bounds: 6, 385, 89, 96
+player_skins/Feminine/eyeball_R
+	bounds: 2994, 377, 87, 96
+player_skins/Feminine/leg_L
+	bounds: 1979, 201, 74, 84
+	offsets: 33, 29, 136, 141
+	rotate: 90
+player_skins/Feminine/leg_R
+	bounds: 2361, 178, 70, 84
+	offsets: 36, 31, 136, 141
+player_skins/Feminine/top
+	bounds: 2446, 1197, 259, 241
+	offsets: 53, 40, 357, 357
+	rotate: 90
+player_skins/Firefighter/hat
+	bounds: 3937, 687, 107, 101
+player_skins/Firefighter/hose
+	bounds: 1251, 151, 71, 64
+player_skins/Firefighter/leg_L
+	bounds: 2221, 62, 38, 43
+	offsets: 15, 14, 69, 71
+	rotate: 90
+player_skins/Firefighter/leg_R
+	bounds: 2472, 79, 38, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Firefighter/top
+	bounds: 3863, 389, 103, 112
+	offsets: 39, 29, 179, 179
+	rotate: 90
+player_skins/Food_Critique/images/eyebrow_L
+	bounds: 2395, 1439, 22, 17
+player_skins/Food_Critique/images/eyebrow_R
+	bounds: 1339, 938, 23, 14
+player_skins/Food_Critique/images/face
+	bounds: 2427, 1421, 73, 35
+player_skins/Food_Critique/images/hat
+	bounds: 2784, 126, 66, 55
+player_skins/Food_Critique/images/head
+	bounds: 3680, 1163, 85, 61
+	offsets: 46, 93, 179, 179
+player_skins/Food_Critique/images/leg_L
+	bounds: 802, 31, 36, 44
+	offsets: 14, 13, 68, 71
+player_skins/Food_Critique/images/leg_R
+	bounds: 345, 21, 37, 43
+	offsets: 15, 14, 68, 71
+	rotate: 90
+player_skins/Food_Critique/images/top
+	bounds: 784, 522, 106, 111
+	offsets: 36, 26, 179, 179
+	rotate: 90
+player_skins/Food_Eater/images/eyebrow_L
+	bounds: 2141, 1440, 24, 16
+player_skins/Food_Eater/images/eyebrow_R
+	bounds: 3757, 1146, 19, 21
+player_skins/Food_Eater/images/head
+	bounds: 3473, 984, 103, 63
+	offsets: 40, 93, 179, 179
+player_skins/Food_Eater/images/leg_L
+	bounds: 1737, 34, 36, 44
+	offsets: 14, 13, 68, 71
+	rotate: 90
+player_skins/Food_Eater/images/leg_R
+	bounds: 2595, 22, 37, 43
+	offsets: 15, 14, 68, 71
+	rotate: 90
+player_skins/Food_Eater/images/top
+	bounds: 413, 610, 118, 119
+	offsets: 24, 23, 179, 179
+	rotate: 90
+player_skins/Gamer/glasses
+	bounds: 1965, 147, 89, 49
+player_skins/Gamer/headphones_back
+	bounds: 3212, 304, 76, 101
+	rotate: 90
+player_skins/Gamer/headphones_front
+	bounds: 556, 315, 83, 93
+	offsets: 0, 1, 83, 94
+	rotate: 90
+player_skins/Gamer/leg_L
+	bounds: 1748, 761, 45, 46
+	offsets: 12, 12, 69, 71
+	rotate: 90
+player_skins/Gamer/leg_R
+	bounds: 3426, 60, 36, 45
+	offsets: 18, 15, 69, 71
+	rotate: 90
+player_skins/Gamer/top
+	bounds: 888, 585, 122, 112
+	offsets: 24, 31, 179, 179
+	rotate: 90
+player_skins/Gargoyle/Copy of   finger_L
+	bounds: 1598, 6, 35, 35
+	offsets: 0, 0, 36, 35
+	rotate: 90
+player_skins/Gargoyle/Copy of   pupil_L
+	bounds: 3161, 25, 35, 35
+player_skins/Gargoyle/Copy of   pupil_R
+	bounds: 2643, 11, 34, 34
+player_skins/Gargoyle/Copy of   thumb_L
+	bounds: 4016, 80, 37, 40
+player_skins/Gargoyle/body_base
+	bounds: 1441, 394, 92, 125
+	offsets: 42, 30, 179, 179
+	rotate: 90
+player_skins/Gargoyle/ear_L
+	bounds: 1908, 70, 32, 42
+	offsets: 0, 1, 32, 43
+player_skins/Gargoyle/ear_R
+	bounds: 2002, 688, 27, 49
+player_skins/Gargoyle/eyeball_L
+	bounds: 3581, 95, 41, 41
+player_skins/Gargoyle/eyeball_R
+	bounds: 3534, 95, 41, 41
+player_skins/Gargoyle/eyebrow
+	bounds: 1233, 565, 70, 38
+player_skins/Gargoyle/eyelids/lid_angry
+	bounds: 3971, 10, 38, 29
+player_skins/Gargoyle/eyelids/lid_blink
+	bounds: 2925, 98, 41, 41
+player_skins/Gargoyle/eyelids/lid_happy
+	bounds: 3717, 13, 40, 23
+player_skins/Gargoyle/eyelids/lid_sad
+	bounds: 1912, 562, 41, 47
+	offsets: 0, 1, 41, 48
+player_skins/Gargoyle/hand_L_fist
+	bounds: 3531, 54, 37, 35
+player_skins/Gargoyle/hand_L_palm
+	bounds: 153, 40, 36, 35
+player_skins/Gargoyle/hand_R_fist
+	bounds: 3274, 40, 36, 35
+player_skins/Gargoyle/leg_L
+	bounds: 2568, 61, 35, 44
+	offsets: 18, 13, 69, 71
+	rotate: 90
+player_skins/Gargoyle/leg_R
+	bounds: 1029, 62, 37, 47
+	offsets: 18, 13, 69, 71
+	rotate: 90
+player_skins/Gargoyle/mouth_flat
+	bounds: 1405, 1069, 30, 18
+player_skins/Gargoyle/nose
+	bounds: 3597, 924, 18, 16
+player_skins/Gargoyle/tail
+	bounds: 2631, 104, 54, 30
+player_skins/Gargoyle/thumb_L
+	bounds: 161, 994, 19, 20
+	offsets: 0, 1, 19, 21
+player_skins/Gargoyle/top
+	bounds: 3536, 581, 103, 128
+	offsets: 37, 14, 179, 179
+	rotate: 90
+player_skins/Gargoyle/wing_L
+	bounds: 2679, 695, 95, 116
+	rotate: 90
+player_skins/Gargoyle/wing_R
+	bounds: 3104, 403, 73, 119
+	rotate: 90
+player_skins/Golden Poop Skin/body_base
+	bounds: 2187, 1171, 255, 285
+	offsets: 51, 58, 357, 357
+player_skins/Golden Poop Skin/leg_L
+	bounds: 2437, 190, 73, 86
+	offsets: 33, 27, 136, 141
+	rotate: 90
+player_skins/Golden Poop Skin/leg_R
+	bounds: 3685, 158, 69, 83
+	offsets: 38, 32, 136, 141
+player_skins/GuyFiery_LookAlike/images/hair
+	bounds: 2495, 668, 112, 95
+	offsets: 0, 0, 112, 96
+player_skins/GuyFiery_LookAlike/images/shades
+	bounds: 6, 606, 125, 80
+player_skins/GuyFiery_LookAlike/images/skin_leg_L
+	bounds: 3325, 44, 40, 43
+	offsets: 13, 14, 68, 71
+	rotate: 90
+player_skins/GuyFiery_LookAlike/images/skin_leg_R
+	bounds: 2172, 1412, 44, 44
+	offsets: 14, 13, 68, 71
+player_skins/GuyFiery_LookAlike/images/top
+	bounds: 916, 482, 106, 111
+	offsets: 36, 26, 179, 179
+	rotate: 90
+player_skins/Heart_Sunglasses/heart_sunglasses
+	bounds: 3351, 188, 93, 51
+player_skins/Hot_Dog_Guy/images/top
+	bounds: 6, 893, 147, 157
+	offsets: 17, 15, 179, 179
+	rotate: 90
+player_skins/Inside out skins/Anger/eyebrow
+	bounds: 2337, 760, 152, 76
+player_skins/Inside out skins/Anger/hair
+	bounds: 1652, 1031, 160, 164
+player_skins/Inside out skins/Anger/leg_L
+	bounds: 169, 187, 76, 84
+	offsets: 31, 28, 136, 141
+	rotate: 90
+player_skins/Inside out skins/Anger/leg_R
+	bounds: 3260, 176, 75, 86
+	offsets: 33, 30, 136, 141
+	rotate: 90
+player_skins/Inside out skins/Anger/top
+	bounds: 353, 841, 189, 110
+	offsets: 81, 41, 357, 357
+player_skins/Inside out skins/Anxiety/body
+	bounds: 1558, 838, 195, 94
+	offsets: 80, 62, 357, 357
+player_skins/Inside out skins/Anxiety/hair
+	bounds: 1236, 1067, 163, 127
+player_skins/Inside out skins/Anxiety/leg_L
+	bounds: 1889, 227, 80, 84
+	offsets: 30, 28, 136, 141
+	rotate: 90
+player_skins/Inside out skins/Anxiety/leg_R
+	bounds: 2933, 212, 81, 85
+	offsets: 33, 31, 136, 141
+	rotate: 90
+player_skins/Inside out skins/Joy/hair
+	bounds: 3338, 1250, 206, 199
+	rotate: 90
+player_skins/Inside out skins/Joy/top
+	bounds: 639, 938, 202, 110
+	offsets: 72, 45, 357, 357
+player_skins/Inside out skins/Sadness/body
+	bounds: 1980, 973, 205, 118
+	offsets: 74, 58, 357, 357
+	rotate: 90
+player_skins/Inside out skins/Sadness/eyewear
+	bounds: 1470, 935, 158, 101
+player_skins/Inside out skins/Sadness/hair
+	bounds: 2387, 1065, 204, 139
+player_skins/Inside out skins/Sadness/leg_L
+	bounds: 1454, 191, 72, 84
+	offsets: 33, 28, 136, 141
+	rotate: 90
+player_skins/Inside out skins/Sadness/leg_R
+	bounds: 2184, 181, 71, 86
+	offsets: 35, 30, 136, 141
+player_skins/Knight/helmet
+	bounds: 3855, 794, 148, 84
+player_skins/Knight/leg_L
+	bounds: 977, 809, 33, 43
+	offsets: 19, 14, 69, 71
+player_skins/Knight/leg_R
+	bounds: 1946, 58, 36, 45
+	offsets: 18, 15, 69, 71
+	rotate: 90
+player_skins/Knight/sword
+	bounds: 2389, 842, 147, 92
+player_skins/Knight/top
+	bounds: 2839, 671, 126, 118
+	offsets: 27, 20, 179, 179
+	rotate: 90
+player_skins/Magical Girl/hair
+	bounds: 3872, 993, 184, 105
+player_skins/Magical Girl/leg_L
+	bounds: 315, 918, 61, 84
+	offsets: 37, 28, 136, 141
+	rotate: 90
+player_skins/Magical Girl/leg_R
+	bounds: 583, 169, 61, 86
+	offsets: 37, 29, 136, 141
+	rotate: 90
+player_skins/Magical Girl/small_twintail_L
+	bounds: 851, 1068, 126, 184
+	rotate: 90
+player_skins/Magical Girl/small_twintail_R
+	bounds: 2775, 917, 129, 128
+player_skins/Magical Girl/top
+	bounds: 3543, 1212, 244, 230
+	offsets: 54, 46, 357, 357
+	rotate: 90
+player_skins/Mohawk/hair
+	bounds: 415, 277, 94, 77
+player_skins/Paper Bag/head
+	bounds: 2742, 782, 145, 130
+	offsets: 16, 34, 178, 178
+player_skins/Paper Bag/skin_leg_L
+	bounds: 2041, 69, 37, 45
+	offsets: 16, 12, 68, 70
+	rotate: 90
+player_skins/Paper Bag/skin_leg_R
+	bounds: 1116, 65, 36, 47
+	offsets: 18, 13, 68, 71
+	rotate: 90
+player_skins/Paper Bag/top
+	bounds: 1025, 338, 97, 110
+	offsets: 40, 30, 178, 178
+	rotate: 90
+player_skins/Patriot/hat
+	bounds: 485, 1067, 186, 127
+player_skins/Patriot/leg_L
+	bounds: 3958, 194, 72, 84
+	offsets: 33, 28, 136, 141
+	rotate: 90
+player_skins/Patriot/moustache
+	bounds: 6, 820, 196, 66
+player_skins/Patriot/skin_leg_R
+	bounds: 3020, 181, 71, 86
+	offsets: 35, 30, 136, 141
+	rotate: 90
+player_skins/Patriot/top
+	bounds: 3218, 872, 190, 99
+	offsets: 80, 58, 357, 357
+player_skins/Pig/body_base
+	bounds: 3352, 417, 107, 128
+	offsets: 37, 29, 179, 179
+	rotate: 90
+player_skins/Pig/ear_L
+	bounds: 3487, 62, 38, 35
+player_skins/Pig/ear_R
+	bounds: 1027, 27, 39, 31
+player_skins/Pig/leg_L
+	bounds: 3497, 16, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Pig/leg_R
+	bounds: 1832, 40, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Pig/nose
+	bounds: 2907, 1434, 32, 22
+player_skins/Pig/tail
+	bounds: 2481, 1211, 39, 24
+player_skins/Pig/top
+	bounds: 2651, 324, 92, 112
+	offsets: 42, 30, 179, 179
+	rotate: 90
+player_skins/Pirate/L_Leg
+	bounds: 651, 53, 38, 44
+	offsets: 15, 13, 69, 71
+	rotate: 90
+player_skins/Pirate/R_Leg
+	bounds: 4009, 40, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Pirate/eyepatch
+	bounds: 527, 404, 136, 106
+player_skins/Pirate/hat
+	bounds: 3229, 386, 116, 73
+player_skins/Pirate/top
+	bounds: 2347, 462, 107, 111
+	offsets: 36, 26, 179, 179
+	rotate: 90
+player_skins/Pizza_Guy/images/top
+	bounds: 2055, 903, 140, 167
+	offsets: 32, 12, 179, 179
+	rotate: 90
+player_skins/Poop Skin/body_base
+	bounds: 1936, 1171, 255, 285
+	offsets: 51, 58, 357, 357
+player_skins/Poop Skin/leg_L
+	bounds: 1799, 190, 73, 86
+	offsets: 33, 27, 136, 141
+	rotate: 90
+player_skins/Poop Skin/leg_R
+	bounds: 3449, 152, 69, 83
+	offsets: 38, 32, 136, 141
+	rotate: 90
+player_skins/Quarterback/hat
+	bounds: 3002, 570, 108, 90
+player_skins/Quarterback/skin_leg_L
+	bounds: 1494, 92, 36, 48
+	offsets: 18, 10, 69, 71
+player_skins/Quarterback/skin_leg_R
+	bounds: 2317, 101, 38, 50
+	offsets: 18, 10, 69, 71
+player_skins/Quarterback/top
+	bounds: 2158, 608, 119, 114
+	offsets: 29, 31, 179, 179
+player_skins/Robot/antenna
+	bounds: 2542, 879, 43, 55
+player_skins/Robot/body_base
+	bounds: 3397, 325, 92, 112
+	offsets: 42, 30, 179, 179
+	rotate: 90
+player_skins/Robot/eyeball_L
+	bounds: 3874, 98, 41, 41
+player_skins/Robot/eyeball_R
+	bounds: 3827, 98, 41, 41
+player_skins/Robot/eyelids/lid_angry
+	bounds: 100, 11, 38, 29
+player_skins/Robot/eyelids/lid_blink
+	bounds: 1447, 99, 41, 41
+player_skins/Robot/eyelids/lid_happy
+	bounds: 1480, 13, 40, 23
+player_skins/Robot/eyelids/lid_sad
+	bounds: 2445, 707, 41, 47
+	offsets: 0, 1, 41, 48
+player_skins/Robot/finger_L
+	bounds: 1778, 870, 19, 19
+player_skins/Robot/hand_L_fist
+	bounds: 412, 59, 37, 35
+	rotate: 90
+player_skins/Robot/hand_L_palm
+	bounds: 845, 40, 36, 35
+player_skins/Robot/hand_R_fist
+	bounds: 2820, 41, 36, 35
+player_skins/Robot/head
+	bounds: 124, 513, 114, 115
+	offsets: 33, 30, 179, 179
+player_skins/Robot/leg_L
+	bounds: 1124, 27, 33, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Robot/leg_R
+	bounds: 3886, 54, 35, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Robot/pupil_L
+	bounds: 3870, 884, 18, 18
+player_skins/Robot/pupil_R
+	bounds: 2892, 893, 18, 18
+player_skins/Robot/thumb_L
+	bounds: 3046, 995, 19, 20
+	offsets: 0, 1, 19, 21
+player_skins/Robot/top
+	bounds: 1711, 454, 106, 113
+	offsets: 37, 25, 179, 179
+	rotate: 90
+player_skins/Samurai/helmet
+	bounds: 2209, 811, 122, 109
+player_skins/Samurai/leg_L
+	bounds: 2841, 80, 39, 45
+	offsets: 15, 13, 69, 71
+	rotate: 90
+player_skins/Samurai/leg_R
+	bounds: 850, 80, 37, 47
+	offsets: 17, 14, 69, 71
+	rotate: 90
+player_skins/Samurai/top
+	bounds: 1217, 607, 121, 117
+	offsets: 31, 21, 179, 179
+player_skins/Schleem_on_Head/hat
+	bounds: 994, 127, 65, 64
+player_skins/Schleem_on_Head/hat cool secret
+	bounds: 2910, 918, 130, 127
+player_skins/Sheriff/hat
+	bounds: 1124, 530, 103, 93
+player_skins/Sheriff/leg_L
+	bounds: 800, 79, 43, 46
+	offsets: 10, 12, 69, 71
+	rotate: 90
+player_skins/Sheriff/leg_R
+	bounds: 273, 1407, 47, 49
+	offsets: 11, 12, 69, 71
+player_skins/Sheriff/moustache
+	bounds: 3736, 992, 60, 26
+player_skins/Sheriff/top
+	bounds: 1455, 728, 135, 124
+	offsets: 15, 19, 179, 179
+	rotate: 90
+player_skins/Skibidi_Toilet/flush_box
+	bounds: 1571, 642, 106, 97
+player_skins/Skibidi_Toilet/top
+	bounds: 3108, 481, 116, 116
+	offsets: 38, 29, 179, 179
+	rotate: 90
+player_skins/Slime Skin/body_base
+	bounds: 2907, 1212, 244, 225
+	offsets: 59, 68, 357, 357
+	rotate: 90
+player_skins/Slime Skin/hat
+	bounds: 3662, 655, 113, 91
+player_skins/Slime Skin/leg_L
+	bounds: 1693, 207, 73, 87
+	offsets: 32, 27, 136, 141
+	rotate: 90
+player_skins/Slime Skin/leg_R
+	bounds: 2268, 208, 75, 90
+	offsets: 36, 29, 136, 141
+	rotate: 90
+player_skins/Soda Fan/back
+	bounds: 3639, 104, 58, 50
+player_skins/Soda Fan/hat
+	bounds: 1368, 257, 87, 65
+player_skins/Soda Fan/leg_L
+	bounds: 3613, 1437, 36, 19
+	offsets: 17, 14, 68, 71
+player_skins/Soda Fan/leg_R
+	bounds: 2423, 1275, 33, 19
+	offsets: 20, 14, 68, 71
+player_skins/Soda Fan/skin_top
+	bounds: 694, 582, 113, 112
+	offsets: 34, 25, 179, 179
+player_skins/Sprunki_Hats/blue_ears/blue_ears
+	bounds: 3965, 1260, 101, 45
+player_skins/Sprunki_Hats/blue_hoody/blue_hoody
+	bounds: 227, 579, 112, 113
+	offsets: 31, 34, 179, 179
+	rotate: 90
+player_skins/Sprunki_Hats/brown_hat/brown_hat
+	bounds: 3587, 188, 92, 53
+player_skins/Sprunki_Hats/bucket_hat/bucket_hat
+	bounds: 1544, 173, 72, 66
+player_skins/Sprunki_Hats/colorful_propeller_hat/colorful_propeller_hat
+	bounds: 3189, 165, 77, 59
+	rotate: 90
+player_skins/Sprunki_Hats/facevisor_antennae/facevisor_antennae
+	bounds: 676, 700, 110, 106
+	offsets: 39, 64, 179, 179
+player_skins/Sprunki_Hats/grassy_hair/grassy_hair_back
+	bounds: 901, 303, 102, 75
+player_skins/Sprunki_Hats/grassy_hair/grassy_hair_front
+	bounds: 3331, 1129, 106, 112
+	rotate: 90
+player_skins/Sprunki_Hats/headphones_antennae/headphones_antennae_back
+	bounds: 1622, 150, 69, 66
+	rotate: 90
+player_skins/Sprunki_Hats/headphones_antennae/headphones_antennae_front
+	bounds: 1247, 730, 110, 104
+player_skins/Sprunki_Hats/pinkbunnyears_bow/pinkbunnyears_bow
+	bounds: 2140, 1188, 84, 67
+player_skins/Sprunki_Hats/purple_spikes/purple_spikes
+	bounds: 3178, 105, 54, 56
+	rotate: 90
+player_skins/Sprunki_Hats/symbal_hat/symbal_hat
+	bounds: 2605, 140, 95, 42
+player_skins/Swamp Thing - Green/body_base
+	bounds: 1779, 757, 129, 137
+	offsets: 23, 33, 178, 178
+	rotate: 90
+player_skins/Swamp Thing - Green/eyeball_L
+	bounds: 1400, 99, 41, 41
+player_skins/Swamp Thing - Green/eyeball_R
+	bounds: 1829, 482, 40, 40
+player_skins/Swamp Thing - Green/finger_L
+	bounds: 3710, 906, 18, 18
+player_skins/Swamp Thing - Green/hand_L_fist
+	bounds: 2933, 57, 37, 35
+player_skins/Swamp Thing - Green/hand_L_palm
+	bounds: 2446, 41, 36, 35
+player_skins/Swamp Thing - Green/hand_R_fist
+	bounds: 1172, 20, 35, 34
+player_skins/Swamp Thing - Green/leg_L
+	bounds: 3587, 246, 33, 41
+	offsets: 17, 14, 68, 70
+player_skins/Swamp Thing - Green/leg_R
+	bounds: 1782, 10, 33, 44
+	offsets: 19, 15, 68, 71
+	rotate: 90
+player_skins/Swamp Thing - Green/mouth_flat
+	bounds: 2892, 1214, 51, 23
+player_skins/T_Rump/face
+	bounds: 2401, 940, 143, 119
+	offsets: 1, 1, 145, 121
+player_skins/T_Rump/hair
+	bounds: 3102, 1091, 223, 144
+player_skins/T_Rump/leg_L
+	bounds: 409, 198, 73, 84
+	offsets: 32, 28, 136, 141
+	rotate: 90
+player_skins/T_Rump/leg_R
+	bounds: 3757, 190, 71, 86
+	offsets: 35, 30, 136, 140
+	rotate: 90
+player_skins/T_Rump/pin
+	bounds: 1710, 72, 37, 37
+player_skins/T_Rump/skin_top
+	bounds: 3773, 1217, 201, 239
+	offsets: 75, 42, 357, 357
+player_skins/T_Rump/tie
+	bounds: 321, 859, 24, 55
+player_skins/Thermal_Skin/body_base
+	bounds: 3961, 327, 92, 112
+	offsets: 42, 30, 179, 179
+	rotate: 90
+player_skins/Thermal_Skin/eyeball_L
+	bounds: 1994, 100, 41, 41
+player_skins/Thermal_Skin/eyeball_R
+	bounds: 1947, 100, 41, 41
+player_skins/Thermal_Skin/eyelids/lid_angry
+	bounds: 682, 12, 38, 29
+player_skins/Thermal_Skin/eyelids/lid_blink
+	bounds: 2123, 101, 41, 41
+player_skins/Thermal_Skin/eyelids/lid_happy
+	bounds: 674, 207, 40, 23
+player_skins/Thermal_Skin/eyelids/lid_sad
+	bounds: 2495, 789, 41, 47
+	offsets: 0, 1, 41, 48
+player_skins/Thermal_Skin/finger_L
+	bounds: 3022, 893, 19, 19
+player_skins/Thermal_Skin/hand_L_fist
+	bounds: 3843, 57, 37, 35
+player_skins/Thermal_Skin/hand_L_palm
+	bounds: 2778, 42, 36, 35
+player_skins/Thermal_Skin/hand_R_fist
+	bounds: 541, 42, 36, 35
+player_skins/Thermal_Skin/leg_L
+	bounds: 634, 17, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Thermal_Skin/leg_R
+	bounds: 1633, 40, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Thermal_Skin/mouth_flat
+	bounds: 230, 1190, 30, 11
+player_skins/Thermal_Skin/mouth_sleep_closed
+	bounds: 1368, 936, 18, 15
+player_skins/Thermal_Skin/mouth_sleep_open
+	bounds: 355, 489, 51, 24
+player_skins/Thermal_Skin/mouth_teethygrin
+	bounds: 3524, 368, 48, 22
+player_skins/Thermal_Skin/pupil_L
+	bounds: 162, 914, 18, 18
+player_skins/Thermal_Skin/pupil_R
+	bounds: 637, 928, 18, 18
+player_skins/Thermal_Skin/shadow
+	bounds: 1246, 283, 116, 60
+	offsets: 3, 2, 122, 64
+player_skins/Thermal_Skin/thumb_L
+	bounds: 1713, 1005, 19, 20
+	offsets: 0, 1, 19, 21
+player_skins/Toy_Fan/cape
+	bounds: 3790, 267, 79, 77
+	rotate: 90
+player_skins/Toy_Fan/glasses
+	bounds: 2701, 188, 87, 57
+player_skins/Toy_Fan/hat
+	bounds: 6, 208, 76, 70
+player_skins/Toy_Fan/skin_leg_L
+	bounds: 2422, 83, 42, 46
+	offsets: 13, 10, 68, 70
+	rotate: 90
+player_skins/Toy_Fan/skin_leg_R
+	bounds: 712, 83, 43, 48
+	offsets: 13, 10, 68, 70
+	rotate: 90
+player_skins/Toy_Fan/top
+	bounds: 3419, 615, 117, 116
+	offsets: 34, 22, 178, 178
+player_skins/Trophy Skin/hat
+	bounds: 1818, 1036, 156, 159
+player_skins/Trophy Skin/head
+	bounds: 3665, 1004, 203, 176
+	offsets: 68, 137, 357, 357
+player_skins/Trophy Skin/leg_L
+	bounds: 2393, 1209, 61, 84
+	offsets: 37, 28, 136, 141
+	rotate: 90
+player_skins/Trophy Skin/leg_R
+	bounds: 828, 175, 61, 86
+	offsets: 37, 29, 136, 141
+	rotate: 90
+player_skins/Trophy Skin/top
+	bounds: 3450, 1029, 225, 221
+	offsets: 61, 60, 357, 357
+player_skins/Unicorn/face
+	bounds: 2765, 1056, 72, 14
+player_skins/Unicorn/hair
+	bounds: 1324, 558, 111, 87
+player_skins/Unicorn/leg_L
+	bounds: 453, 34, 34, 43
+	offsets: 18, 14, 69, 71
+player_skins/Unicorn/leg_R
+	bounds: 3960, 53, 35, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/Unicorn/mouth_unicorn
+	bounds: 454, 1121, 25, 24
+player_skins/Unicorn/tail
+	bounds: 232, 110, 53, 58
+	rotate: 90
+player_skins/VR_headset/vr
+	bounds: 784, 262, 101, 60
+player_skins/alien/antenna
+	bounds: 1477, 356, 67, 33
+player_skins/alien/body
+	bounds: 1363, 650, 104, 128
+	offsets: 38, 28, 179, 179
+player_skins/alien/ear_L
+	bounds: 3074, 1187, 22, 26
+player_skins/alien/ear_R
+	bounds: 3073, 1156, 22, 25
+player_skins/alien/leg_L
+	bounds: 2886, 56, 37, 43
+	offsets: 16, 14, 69, 71
+	rotate: 90
+player_skins/alien/leg_R
+	bounds: 1566, 491, 37, 46
+	offsets: 18, 14, 69, 71
+player_skins/android/antenna_L
+	bounds: 3046, 1021, 21, 24
+player_skins/android/antenna_R
+	bounds: 3073, 1095, 21, 24
+player_skins/android/body
+	bounds: 3762, 351, 93, 108
+	offsets: 42, 30, 179, 179
+	rotate: 90
+player_skins/android/leg_L
+	bounds: 2910, 19, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/android/leg_R
+	bounds: 946, 51, 34, 45
+	offsets: 18, 15, 69, 71
+player_skins/baby carrier/carrier
+	bounds: 652, 130, 102, 70
+	offsets: 41, 18, 179, 179
+player_skins/baby carrier/carrier_cool
+	bounds: 3536, 915, 206, 139
+	offsets: 82, 36, 357, 357
+player_skins/biffle/leg_L
+	bounds: 754, 51, 38, 44
+	offsets: 15, 14, 68, 71
+	rotate: 90
+player_skins/biffle/skin_hat
+	bounds: 2262, 1085, 117, 82
+player_skins/biffle/skin_leg_R
+	bounds: 1682, 27, 39, 43
+	offsets: 16, 14, 68, 71
+	rotate: 90
+player_skins/biffle/skin_top
+	bounds: 1695, 346, 103, 107
+	offsets: 37, 30, 179, 179
+	rotate: 90
+player_skins/bride/hair
+	bounds: 3162, 764, 116, 103
+player_skins/bride/leg_L
+	bounds: 266, 67, 36, 45
+	offsets: 18, 12, 69, 71
+	rotate: 90
+player_skins/bride/leg_R
+	bounds: 2801, 737, 38, 46
+	offsets: 18, 14, 69, 71
+player_skins/bride/top
+	bounds: 1446, 486, 102, 115
+	offsets: 41, 26, 179, 179
+	rotate: 90
+player_skins/bride/veil
+	bounds: 2013, 802, 132, 97
+player_skins/bunny_ears/bunny_ears
+	bounds: 3409, 245, 75, 75
+player_skins/button_plague/button_plague
+	bounds: 6, 691, 123, 130
+	offsets: 25, 25, 179, 179
+	rotate: 90
+player_skins/candy boss/backpack
+	bounds: 2542, 769, 131, 92
+player_skins/candy boss/hat
+	bounds: 355, 149, 94, 46
+player_skins/candy boss/leg_L
+	bounds: 2349, 68, 41, 45
+	offsets: 13, 12, 68, 71
+	rotate: 90
+player_skins/candy boss/leg_R
+	bounds: 316, 59, 40, 43
+	offsets: 15, 14, 68, 71
+	rotate: 90
+player_skins/candy boss/skin_top
+	bounds: 2385, 565, 107, 111
+	offsets: 35, 26, 179, 179
+	rotate: 90
+player_skins/chicken suit/Leg_L
+	bounds: 2988, 60, 33, 46
+	offsets: 18, 11, 69, 71
+	rotate: 90
+player_skins/chicken suit/Leg_R
+	bounds: 2044, 30, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/chicken suit/skin_top
+	bounds: 258, 1091, 243, 365
+	offsets: 88, 99, 464, 464
+player_skins/chicken suit/tail
+	bounds: 2427, 131, 55, 74
+	rotate: 90
+player_skins/clown/hair
+	bounds: 3695, 752, 125, 94
+player_skins/clown/leg_L
+	bounds: 3333, 81, 44, 47
+	offsets: 17, 11, 69, 71
+	rotate: 90
+player_skins/clown/leg_R
+	bounds: 3748, 82, 42, 47
+	offsets: 18, 13, 69, 71
+	rotate: 90
+player_skins/clown/nose
+	bounds: 984, 9, 35, 28
+player_skins/clown/top
+	bounds: 340, 519, 122, 108
+	offsets: 29, 30, 179, 179
+player_skins/colored gremlin/Copy of  mouth_flat
+	bounds: 236, 1440, 30, 16
+player_skins/colored gremlin/body_base
+	bounds: 268, 664, 118, 142
+	offsets: 31, 27, 179, 179
+	rotate: 90
+player_skins/colored gremlin/brow
+	bounds: 3254, 129, 79, 42
+player_skins/colored gremlin/ear_L
+	bounds: 3749, 130, 72, 55
+player_skins/colored gremlin/ear_R
+	bounds: 1791, 128, 68, 59
+	offsets: 0, 1, 68, 60
+player_skins/colored gremlin/eyeball_L
+	bounds: 407, 102, 41, 41
+player_skins/colored gremlin/eyeball_R
+	bounds: 3269, 257, 41, 41
+player_skins/colored gremlin/finger_L
+	bounds: 1936, 1260, 19, 21
+player_skins/colored gremlin/hand_L_fist
+	bounds: 1996, 59, 37, 35
+player_skins/colored gremlin/hand_L_palm
+	bounds: 3747, 42, 36, 35
+player_skins/colored gremlin/hand_R_fist
+	bounds: 985, 43, 36, 35
+player_skins/colored gremlin/leg_L
+	bounds: 3039, 42, 33, 45
+	offsets: 18, 12, 69, 71
+	rotate: 90
+player_skins/colored gremlin/leg_R
+	bounds: 6, 62, 34, 46
+	offsets: 18, 13, 69, 71
+	rotate: 90
+player_skins/colored gremlin/pupil_L
+	bounds: 2907, 1410, 8, 18
+player_skins/colored gremlin/pupil_R
+	bounds: 493, 1423, 7, 17
+player_skins/colored gremlin/tail
+	bounds: 1151, 848, 38, 26
+player_skins/colored gremlin/thumb_L
+	bounds: 6, 1384, 19, 21
+player_skins/cupid/cheeks
+	bounds: 2843, 1052, 24, 18
+	offsets: 1, 3, 25, 21
+player_skins/cupid/hair
+	bounds: 2236, 464, 98, 94
+player_skins/cupid/leg_R
+	bounds: 118, 80, 44, 45
+	offsets: 14, 14, 69, 71
+	rotate: 90
+player_skins/cupid/top
+	bounds: 3088, 650, 141, 117
+	offsets: 19, 24, 179, 179
+player_skins/cupid/wing_L
+	bounds: 128, 774, 69, 40
+player_skins/cupid/wing_R
+	bounds: 3695, 853, 61, 40
+player_skins/disco/glasses
+	bounds: 1977, 281, 93, 76
+player_skins/disco/hair
+	bounds: 1197, 848, 136, 104
+player_skins/disco/leg_L
+	bounds: 1075, 34, 36, 44
+	offsets: 14, 13, 68, 71
+	rotate: 90
+player_skins/disco/leg_R
+	bounds: 3450, 22, 37, 43
+	offsets: 15, 14, 68, 71
+	rotate: 90
+player_skins/disco/skin_body
+	bounds: 2434, 334, 102, 107
+	offsets: 36, 30, 179, 179
+	rotate: 90
+player_skins/discord/headphones_back
+	bounds: 2091, 191, 57, 87
+	rotate: 90
+player_skins/discord/headphones_front
+	bounds: 101, 335, 95, 83
+player_skins/discord/top
+	bounds: 2872, 412, 103, 116
+	offsets: 38, 28, 179, 179
+	rotate: 90
+player_skins/dragon/head
+	bounds: 1139, 292, 101, 74
+player_skins/dragon/leg_L
+	bounds: 1396, 58, 35, 44
+	offsets: 18, 13, 69, 71
+	rotate: 90
+player_skins/dragon/leg_R
+	bounds: 458, 542, 34, 46
+	offsets: 18, 13, 69, 71
+player_skins/dragon/mouth_dragon
+	bounds: 747, 18, 42, 28
+player_skins/dragon/tail
+	bounds: 1694, 115, 61, 32
+player_skins/dragon/top
+	bounds: 785, 327, 92, 112
+	offsets: 42, 30, 179, 179
+	rotate: 90
+player_skins/dragon/wing_L
+	bounds: 3108, 118, 64, 50
+player_skins/dragon/wing_R
+	bounds: 227, 434, 64, 45
+player_skins/evil_sorceror/brow_L
+	bounds: 3740, 1214, 28, 13
+player_skins/evil_sorceror/brow_R
+	bounds: 3073, 1125, 21, 25
+player_skins/evil_sorceror/hat
+	bounds: 3894, 884, 144, 103
+	offsets: 0, 1, 144, 104
+player_skins/evil_sorceror/leg_L
+	bounds: 3862, 20, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/evil_sorceror/leg_R
+	bounds: 2497, 41, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/evil_sorceror/stache
+	bounds: 3537, 142, 96, 40
+player_skins/evil_sorceror/top
+	bounds: 3734, 851, 155, 137
+	offsets: 12, 5, 179, 179
+player_skins/explorer/backpack
+	bounds: 296, 109, 54, 52
+	rotate: 90
+player_skins/explorer/hat
+	bounds: 1166, 157, 79, 58
+player_skins/explorer/leg_L
+	bounds: 393, 21, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/explorer/leg_R
+	bounds: 2728, 45, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/explorer/rope
+	bounds: 927, 721, 38, 43
+player_skins/explorer/top
+	bounds: 815, 409, 113, 111
+	offsets: 34, 31, 179, 179
+	rotate: 90
+player_skins/fairy_princess/butterfly_accessory
+	bounds: 984, 84, 40, 37
+player_skins/fairy_princess/ear_back
+	bounds: 1093, 768, 24, 39
+player_skins/fairy_princess/hair
+	bounds: 3826, 685, 103, 105
+	rotate: 90
+player_skins/fairy_princess/leg_L
+	bounds: 1167, 60, 35, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/fairy_princess/leg_R
+	bounds: 52, 11, 33, 43
+	offsets: 20, 16, 69, 71
+	rotate: 90
+player_skins/fairy_princess/top
+	bounds: 2254, 558, 112, 116
+	offsets: 33, 25, 179, 179
+	rotate: 90
+player_skins/fairy_princess/wings
+	bounds: 537, 628, 151, 67
+player_skins/fisherman/fishing_rod
+	bounds: 1634, 941, 84, 73
+	rotate: 90
+player_skins/fisherman/hat
+	bounds: 1131, 228, 94, 58
+	offsets: 4, 0, 98, 58
+player_skins/fisherman/leg_L
+	bounds: 2743, 81, 41, 44
+	offsets: 14, 14, 69, 71
+	rotate: 90
+player_skins/fisherman/leg_R
+	bounds: 166, 80, 40, 46
+	offsets: 16, 14, 69, 71
+	rotate: 90
+player_skins/fisherman/top
+	bounds: 714, 434, 107, 106
+	offsets: 36, 31, 179, 179
+player_skins/food wizard/hat
+	bounds: 2151, 728, 148, 77
+player_skins/food wizard/skin_face
+	bounds: 930, 384, 89, 94
+player_skins/food wizard/skin_top
+	bounds: 390, 731, 112, 130
+	offsets: 33, 9, 178, 178
+	rotate: 90
+player_skins/garryblox/leg_L
+	bounds: 2239, 23, 35, 45
+	offsets: 18, 11, 68, 71
+	rotate: 90
+player_skins/garryblox/leg_R
+	bounds: 1749, 821, 34, 46
+	offsets: 20, 11, 68, 71
+player_skins/garryblox/skin_head
+	bounds: 6, 99, 55, 32
+	offsets: 77, 62, 179, 179
+player_skins/garryblox/skin_top
+	bounds: 492, 923, 138, 152
+	offsets: 0, 27, 179, 179
+	rotate: 90
+player_skins/garryblox_old/leg_L
+	bounds: 3616, 23, 33, 43
+	offsets: 18, 13, 68, 71
+	rotate: 90
+player_skins/garryblox_old/leg_R
+	bounds: 2691, 448, 34, 44
+	offsets: 19, 15, 68, 71
+player_skins/garryblox_old/skin_head
+	bounds: 427, 360, 123, 65
+	offsets: 3, 1, 131, 75
+player_skins/garryblox_old/skin_top
+	bounds: 613, 492, 114, 110
+	offsets: 35, 27, 179, 179
+player_skins/gladiator/cape_back
+	bounds: 3147, 248, 116, 50
+player_skins/gladiator/helmet
+	bounds: 208, 768, 107, 118
+	offsets: 0, 0, 107, 119
+player_skins/gladiator/leg_L
+	bounds: 2091, 59, 37, 44
+	offsets: 16, 13, 69, 71
+	rotate: 90
+player_skins/gladiator/leg_R
+	bounds: 3699, 68, 36, 44
+	offsets: 18, 15, 69, 71
+	rotate: 90
+player_skins/gladiator/spear
+	bounds: 3046, 883, 166, 88
+player_skins/gladiator/top
+	bounds: 496, 515, 107, 119
+	offsets: 36, 23, 179, 179
+	rotate: 90
+player_skins/goku_hair/hair
+	bounds: 834, 869, 151, 95
+player_skins/goku_hair/hair ssg
+	bounds: 2597, 867, 151, 95
+player_skins/groom/hair
+	bounds: 2192, 273, 95, 73
+	rotate: 90
+player_skins/groom/leg_L
+	bounds: 1456, 57, 36, 44
+	offsets: 18, 13, 69, 71
+	rotate: 90
+player_skins/groom/leg_R
+	bounds: 363, 60, 36, 44
+	offsets: 18, 15, 69, 71
+	rotate: 90
+player_skins/groom/top
+	bounds: 1456, 591, 117, 110
+	offsets: 30, 30, 179, 179
+	rotate: 90
+player_skins/helloiamk8/skin_head
+	bounds: 3414, 737, 119, 96
+	offsets: 6, 4, 133, 105
+player_skins/helloiamk8/skin_leg_L
+	bounds: 3348, 8, 34, 41
+	offsets: 17, 15, 68, 71
+	rotate: 90
+player_skins/helloiamk8/skin_leg_R
+	bounds: 887, 28, 35, 45
+	offsets: 18, 13, 68, 71
+	rotate: 90
+player_skins/helloiamk8/skin_top
+	bounds: 6, 486, 114, 112
+	offsets: 32, 28, 179, 179
+	rotate: 90
+player_skins/henwy/skin_top
+	bounds: 2258, 926, 138, 152
+	offsets: 0, 27, 179, 179
+player_skins/lion/body_base
+	bounds: 3482, 396, 109, 105
+	offsets: 37, 34, 179, 179
+player_skins/lion/ear_L
+	bounds: 454, 83, 38, 41
+player_skins/lion/ear_R
+	bounds: 515, 316, 35, 38
+player_skins/lion/hair_back
+	bounds: 2305, 676, 134, 78
+player_skins/lion/hair_top
+	bounds: 2256, 157, 97, 46
+player_skins/lion/leg_L
+	bounds: 2139, 47, 35, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/lion/leg_R
+	bounds: 4058, 9, 32, 42
+	offsets: 20, 16, 69, 71
+player_skins/lion/mouth_lion
+	bounds: 2972, 99, 46, 35
+player_skins/lookum/leg_L
+	bounds: 1259, 10, 31, 43
+	offsets: 18, 14, 68, 71
+	rotate: 90
+player_skins/lookum/leg_R
+	bounds: 3404, 9, 34, 43
+	offsets: 18, 14, 68, 71
+	rotate: 90
+player_skins/lookum/skin_hat
+	bounds: 1568, 245, 84, 66
+	rotate: 90
+player_skins/lookum/skin_head
+	bounds: 344, 634, 59, 25
+	offsets: 2, 2, 64, 29
+player_skins/lookum/skin_top
+	bounds: 1005, 565, 127, 114
+	offsets: 12, 28, 179, 179
+	rotate: 90
+player_skins/mad_scientist/finger_L
+	bounds: 1441, 1069, 19, 18
+player_skins/mad_scientist/hair
+	bounds: 1051, 939, 140, 127
+player_skins/mad_scientist/hand_L_fist
+	bounds: 3781, 705, 39, 41
+player_skins/mad_scientist/hand_L_palm
+	bounds: 1087, 228, 37, 40
+player_skins/mad_scientist/hand_R_fist
+	bounds: 3385, 86, 36, 39
+player_skins/mad_scientist/leg_L
+	bounds: 3372, 45, 35, 44
+	offsets: 17, 13, 69, 71
+	rotate: 90
+player_skins/mad_scientist/leg_R
+	bounds: 3538, 186, 35, 44
+	offsets: 18, 15, 69, 71
+	rotate: 90
+player_skins/mad_scientist/thumb_L
+	bounds: 2506, 1436, 19, 20
+	offsets: 0, 1, 19, 21
+player_skins/mad_scientist/top
+	bounds: 2777, 490, 106, 113
+	offsets: 41, 25, 179, 179
+	rotate: 90
+player_skins/miner_helmet/hat
+	bounds: 1032, 441, 109, 83
+	offsets: 0, 2, 114, 91
+player_skins/misc/cupcake_hat
+	bounds: 160, 126, 56, 66
+	rotate: 90
+player_skins/misc/flower_hat
+	bounds: 669, 355, 110, 73
+player_skins/misc/hair
+	bounds: 3413, 839, 129, 107
+	rotate: 90
+player_skins/misc/rose_hat
+	bounds: 4025, 126, 63, 65
+	rotate: 90
+player_skins/nicovald/leg_L
+	bounds: 2692, 12, 32, 43
+	offsets: 17, 14, 68, 71
+	rotate: 90
+player_skins/nicovald/leg_R
+	bounds: 1214, 34, 35, 44
+	offsets: 18, 15, 68, 71
+	rotate: 90
+player_skins/nicovald/skin_head
+	bounds: 1982, 366, 92, 89
+	offsets: 2, 1, 95, 93
+player_skins/nicovald/skin_top
+	bounds: 3662, 526, 123, 118
+	offsets: 40, 22, 179, 179
+	rotate: 90
+player_skins/ninja/body
+	bounds: 791, 665, 114, 131
+	offsets: 29, 15, 179, 179
+	rotate: 90
+player_skins/ninja/head
+	bounds: 971, 690, 117, 116
+	offsets: 29, 34, 179, 179
+player_skins/ninja/leg_L
+	bounds: 2016, 906, 39, 43
+	offsets: 15, 14, 69, 71
+player_skins/ninja/leg_R
+	bounds: 1757, 81, 44, 47
+	offsets: 14, 15, 69, 71
+	rotate: 90
+player_skins/not_moana/hair_back
+	bounds: 525, 713, 123, 92
+player_skins/not_moana/hair_top
+	bounds: 1864, 999, 63, 31
+player_skins/not_moana/top
+	bounds: 2499, 541, 102, 121
+	offsets: 37, 20, 179, 179
+player_skins/paddington_bear/hat
+	bounds: 2989, 479, 109, 85
+player_skins/paddington_bear/top
+	bounds: 139, 649, 117, 114
+	offsets: 33, 24, 179, 179
+player_skins/party_hat/party gear
+	bounds: 3255, 994, 65, 91
+player_skins/patp/skin_hat
+	bounds: 6, 1049, 90, 69
+player_skins/patp/skin_top
+	bounds: 1564, 522, 114, 113
+	offsets: 33, 28, 179, 179
+	rotate: 90
+player_skins/penguin/body
+	bounds: 1361, 328, 92, 112
+	offsets: 42, 30, 179, 179
+	rotate: 90
+player_skins/penguin/hair
+	bounds: 2399, 337, 29, 31
+player_skins/penguin/head
+	bounds: 2567, 418, 119, 76
+	offsets: 29, 71, 179, 179
+player_skins/penguin/leg_L
+	bounds: 1534, 77, 36, 46
+	offsets: 17, 12, 69, 71
+	rotate: 90
+player_skins/penguin/leg_R
+	bounds: 1659, 74, 37, 46
+	offsets: 18, 13, 69, 71
+	rotate: 90
+player_skins/penguin/mouth_penguin
+	bounds: 3802, 995, 27, 13
+player_skins/pharaoh/chin
+	bounds: 631, 1040, 24, 21
+player_skins/pharaoh/crown
+	bounds: 1694, 153, 91, 49
+player_skins/pharaoh/crown_back
+	bounds: 3024, 783, 132, 94
+player_skins/pharaoh/eyeball_L
+	bounds: 1640, 236, 47, 41
+player_skins/pharaoh/eyeball_R
+	bounds: 3487, 103, 41, 45
+player_skins/pharaoh/leg_L
+	bounds: 3800, 21, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/pharaoh/leg_R
+	bounds: 1317, 42, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/pharaoh/top
+	bounds: 3771, 575, 104, 123
+	offsets: 36, 18, 179, 179
+	rotate: 90
+player_skins/pizza prince/Backpack
+	bounds: 162, 1133, 90, 51
+player_skins/pizza prince/hat
+	bounds: 3900, 609, 70, 64
+	rotate: 90
+player_skins/pizza prince/leg_L
+	bounds: 1226, 71, 41, 45
+	offsets: 13, 12, 68, 71
+	rotate: 90
+player_skins/pizza prince/leg_R
+	bounds: 2215, 1000, 40, 43
+	offsets: 15, 14, 68, 71
+player_skins/pizza prince/skin_top
+	bounds: 3436, 505, 107, 111
+	offsets: 35, 26, 179, 179
+	rotate: 90
+player_skins/police riot/body
+	bounds: 1678, 558, 128, 110
+	offsets: 28, 29, 179, 179
+player_skins/police riot/head
+	bounds: 115, 423, 107, 85
+	offsets: 37, 63, 179, 179
+player_skins/police riot/leg_L
+	bounds: 2170, 84, 40, 47
+	offsets: 14, 11, 69, 71
+	rotate: 90
+player_skins/police riot/leg_R
+	bounds: 3024, 92, 42, 48
+	offsets: 15, 12, 69, 71
+	rotate: 90
+player_skins/posh gentleman/L_eyebrow_posh
+	bounds: 3280, 976, 29, 12
+player_skins/posh gentleman/L_eyelid_posh
+	bounds: 3069, 13, 41, 24
+player_skins/posh gentleman/hat
+	bounds: 455, 130, 75, 47
+player_skins/posh gentleman/leg_L
+	bounds: 3290, 80, 38, 43
+	offsets: 18, 13, 69, 71
+player_skins/posh gentleman/leg_R
+	bounds: 1122, 105, 39, 46
+	offsets: 18, 14, 69, 71
+player_skins/posh gentleman/monocle
+	bounds: 1683, 676, 63, 49
+	rotate: 90
+player_skins/posh gentleman/moustache
+	bounds: 1362, 426, 59, 23
+player_skins/posh gentleman/pipe
+	bounds: 256, 226, 49, 36
+player_skins/posh gentleman/top
+	bounds: 306, 379, 100, 116
+	offsets: 41, 25, 179, 179
+	rotate: 90
+player_skins/potato/body
+	bounds: 3227, 464, 94, 123
+	offsets: 43, 26, 179, 179
+	rotate: 90
+player_skins/potato/hat
+	bounds: 3526, 869, 33, 41
+player_skins/potato/leg_L
+	bounds: 3176, 63, 36, 45
+	offsets: 17, 12, 69, 71
+	rotate: 90
+player_skins/potato/leg_R
+	bounds: 2690, 82, 41, 48
+	offsets: 17, 13, 69, 71
+	rotate: 90
+player_skins/potato/mouth_potato
+	bounds: 478, 1446, 16, 10
+player_skins/pumpkin_head/pumpkin_head
+	bounds: 3288, 766, 121, 107
+	offsets: 30, 51, 179, 179
+player_skins/rockstar/guitar
+	bounds: 1197, 959, 89, 102
+player_skins/rockstar/hair
+	bounds: 2098, 410, 105, 83
+player_skins/rockstar/leg_L
+	bounds: 2218, 932, 43, 46
+	offsets: 14, 12, 69, 71
+player_skins/rockstar/leg_R
+	bounds: 6, 1409, 42, 47
+	offsets: 17, 13, 69, 71
+player_skins/rockstar/shades
+	bounds: 200, 267, 108, 66
+	offsets: 40, 67, 179, 179
+player_skins/rockstar/top
+	bounds: 1593, 418, 104, 114
+	offsets: 38, 28, 179, 179
+	rotate: 90
+player_skins/roman_emperor/hair
+	bounds: 3490, 227, 91, 60
+player_skins/roman_emperor/leg_L
+	bounds: 1977, 21, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/roman_emperor/leg_R
+	bounds: 1268, 45, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/roman_emperor/top
+	bounds: 3972, 572, 110, 118
+	offsets: 36, 23, 179, 179
+	rotate: 90
+player_skins/scuba/goggles
+	bounds: 1876, 310, 119, 102
+	offsets: 33, 62, 179, 179
+	rotate: 90
+player_skins/scuba/leg_L
+	bounds: 3351, 383, 51, 50
+	offsets: 15, 7, 69, 71
+	rotate: 90
+player_skins/scuba/leg_R
+	bounds: 2844, 630, 53, 53
+	offsets: 16, 8, 69, 71
+player_skins/scuba/mouth
+	bounds: 4044, 884, 42, 34
+player_skins/scuba/tank
+	bounds: 2679, 802, 59, 53
+	rotate: 90
+player_skins/scuba/top
+	bounds: 1144, 371, 107, 111
+	offsets: 36, 31, 179, 179
+	rotate: 90
+player_skins/scuba/tube
+	bounds: 3755, 1433, 20, 23
+player_skins/secret service/earpiece
+	bounds: 1166, 101, 50, 54
+	rotate: 90
+player_skins/secret service/glasses
+	bounds: 851, 970, 194, 92
+	offsets: 0, 1, 194, 93
+player_skins/secret service/hair
+	bounds: 3073, 977, 176, 108
+	offsets: 0, 1, 176, 109
+player_skins/secret service/leg_L
+	bounds: 998, 196, 72, 84
+	offsets: 33, 28, 136, 141
+	rotate: 90
+player_skins/secret service/leg_R
+	bounds: 737, 185, 71, 86
+	offsets: 35, 30, 136, 141
+	rotate: 90
+player_skins/secret service/top
+	bounds: 2565, 966, 204, 104
+	offsets: 78, 54, 357, 357
+player_skins/sigils/hat
+	bounds: 2522, 262, 96, 66
+player_skins/sigils/leg_L
+	bounds: 6, 24, 34, 43
+	offsets: 16, 14, 68, 71
+	rotate: 90
+player_skins/sigils/leg_R
+	bounds: 2546, 23, 35, 43
+	offsets: 18, 15, 68, 71
+	rotate: 90
+player_skins/sigils/skin_top
+	bounds: 1253, 348, 101, 109
+	offsets: 39, 31, 179, 179
+	rotate: 90
+player_skins/simple_crown/crown
+	bounds: 648, 437, 60, 50
+player_skins/snack vendor/hat
+	bounds: 2507, 121, 61, 60
+player_skins/snack vendor/top
+	bounds: 2119, 498, 120, 111
+	offsets: 40, 30, 179, 179
+player_skins/snowman/body_base
+	bounds: 203, 337, 90, 110
+	offsets: 43, 31, 179, 179
+	rotate: 90
+player_skins/snowman/face
+	bounds: 2060, 111, 58, 31
+	offsets: 93, 68, 179, 179
+player_skins/snowman/hat
+	bounds: 2359, 115, 58, 57
+player_skins/snowman/leg_L
+	bounds: 2862, 21, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/snowman/leg_R
+	bounds: 1584, 62, 35, 47
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/ssundee/facial_hair
+	bounds: 1226, 112, 77, 33
+player_skins/ssundee/hair
+	bounds: 3926, 140, 88, 48
+	offsets: 0, 0, 89, 48
+player_skins/ssundee/leg_L
+	bounds: 282, 30, 32, 44
+	offsets: 18, 13, 69, 71
+	rotate: 90
+player_skins/ssundee/leg_R
+	bounds: 6, 891, 33, 46
+	offsets: 18, 13, 69, 71
+	rotate: 90
+player_skins/ssundee/shades
+	bounds: 2078, 252, 109, 55
+	offsets: 38, 69, 179, 179
+player_skins/ssundee/top
+	bounds: 415, 429, 106, 106
+	offsets: 36, 31, 179, 179
+	rotate: 90
+player_skins/super_saiyan_hair/hair
+	bounds: 546, 811, 124, 107
+player_skins/super_saiyan_hair/hair ssgssb
+	bounds: 3565, 811, 124, 107
+player_skins/superhero_female/cape
+	bounds: 2624, 269, 118, 50
+player_skins/superhero_female/hair
+	bounds: 1123, 743, 118, 99
+player_skins/superhero_female/leg_L
+	bounds: 1432, 22, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/superhero_female/leg_R
+	bounds: 587, 45, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/superhero_female/mask
+	bounds: 88, 262, 103, 68
+	offsets: 40, 66, 179, 179
+player_skins/superhero_female/top
+	bounds: 1224, 451, 105, 115
+	offsets: 36, 26, 179, 179
+	rotate: 90
+player_skins/superhero_male/cape
+	bounds: 3960, 272, 118, 50
+player_skins/superhero_male/hair
+	bounds: 3873, 214, 79, 68
+player_skins/superhero_male/leg_L
+	bounds: 1367, 23, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/superhero_male/leg_R
+	bounds: 3223, 45, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/superhero_male/top
+	bounds: 3575, 357, 102, 110
+	offsets: 37, 31, 179, 179
+	rotate: 90
+player_skins/sushi chef/body
+	bounds: 2076, 312, 92, 111
+	offsets: 42, 30, 179, 179
+	rotate: 90
+player_skins/sushi chef/leg_L
+	bounds: 1579, 790, 37, 47
+	offsets: 14, 10, 68, 71
+player_skins/sushi chef/leg_R
+	bounds: 498, 83, 41, 48
+	offsets: 14, 10, 68, 71
+	rotate: 90
+player_skins/sushi chef/skin_head
+	bounds: 536, 126, 91, 39
+	offsets: 34, 97, 179, 179
+player_skins/sushi chef/skin_top
+	bounds: 2886, 566, 107, 111
+	offsets: 35, 26, 179, 179
+	rotate: 90
+player_skins/swimmer/floater
+	bounds: 3539, 688, 129, 117
+	offsets: 25, 25, 179, 179
+player_skins/swimmer/tail_fin
+	bounds: 2337, 870, 41, 50
+player_skins/sword_in_head/hat
+	bounds: 1495, 869, 56, 60
+player_skins/tarred_feathered/tarred_feathered_skin
+	bounds: 2959, 665, 112, 126
+	offsets: 27, 30, 179, 179
+	rotate: 90
+player_skins/toy_maker/hat
+	bounds: 313, 225, 90, 60
+player_skins/toy_maker/leg_L
+	bounds: 2674, 47, 37, 43
+	offsets: 15, 14, 68, 70
+	rotate: 90
+player_skins/toy_maker/leg_R
+	bounds: 1552, 25, 39, 43
+	offsets: 16, 14, 68, 70
+	rotate: 90
+player_skins/toy_maker/pencil
+	bounds: 3021, 13, 42, 24
+player_skins/toy_maker/top
+	bounds: 3768, 460, 113, 108
+	offsets: 33, 31, 178, 178
+	rotate: 90
+player_skins/vampire/hair
+	bounds: 2706, 128, 72, 54
+player_skins/vampire/leg_L
+	bounds: 1808, 83, 39, 45
+	offsets: 17, 13, 69, 71
+	rotate: 90
+player_skins/vampire/leg_R
+	bounds: 3229, 711, 42, 47
+	offsets: 18, 13, 69, 71
+player_skins/vampire/mouth
+	bounds: 2337, 843, 42, 21
+player_skins/vampire/top
+	bounds: 991, 805, 156, 128
+	offsets: 9, 19, 179, 179
+player_skins/very_fancy_crown/crown
+	bounds: 3848, 145, 72, 63
+player_skins/wumpus/body
+	bounds: 2822, 329, 92, 112
+	offsets: 42, 30, 179, 179
+	rotate: 90
+player_skins/wumpus/ear_L
+	bounds: 3049, 334, 30, 37
+player_skins/wumpus/ear_R
+	bounds: 1584, 745, 31, 37
+player_skins/wumpus/leaf_hat
+	bounds: 736, 546, 42, 32
+player_skins/wumpus/leg_L
+	bounds: 2973, 24, 32, 43
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/wumpus/leg_R
+	bounds: 491, 45, 34, 46
+	offsets: 18, 14, 69, 71
+	rotate: 90
+player_skins/wumpus/mouth
+	bounds: 2488, 10, 35, 27
+player_skins/zud/skin_head
+	bounds: 2728, 598, 110, 91
+	offsets: 6, 2, 116, 96
+player_skins/zud/skin_leg_L
+	bounds: 2187, 26, 35, 43
+	offsets: 16, 14, 68, 71
+	rotate: 90
+player_skins/zud/skin_leg_R
+	bounds: 3201, 9, 34, 43
+	offsets: 18, 14, 68, 71
+	rotate: 90
+player_skins/zud/skin_top
+	bounds: 2285, 283, 91, 108
+	offsets: 44, 32, 179, 179
+	rotate: 90
+revolver
+	bounds: 677, 1054, 168, 140
+	offsets: 0, 0, 168, 141
+shadow
+	bounds: 1009, 274, 116, 59
+	offsets: 3, 3, 122, 64

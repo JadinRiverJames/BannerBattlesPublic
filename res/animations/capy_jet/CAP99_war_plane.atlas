@@ -1,0 +1,11 @@
+CAP99_war_plane.png
+	size: 2852, 864
+	filter: Linear, Linear
+Capybara_war plane
+	bounds: 3, 3, 1376, 856
+Capybara_war plane shadow
+	bounds: 1382, 3, 1376, 856
+flamethrower_jet
+	bounds: 2761, 444, 415, 88
+	offsets: 1, 1, 417, 90
+	rotate: 90

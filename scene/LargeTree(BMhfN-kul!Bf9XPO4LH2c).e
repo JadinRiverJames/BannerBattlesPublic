@@ -1,0 +1,38 @@
+13
+450971566081
+336552798342053 1728640033816870300
+{
+  "name": "LargeTree",
+  "local_enabled": true,
+  "local_position": {
+    "X": 17.7000408172607422,
+    "Y": 5.8975148200988770
+  },
+  "local_rotation": 0,
+  "local_scale": {
+    "X": 1,
+    "Y": 1
+  },
+  "previous_sibling": "336552798310128:1728640033816855200",
+  "next_sibling": "336552798374211:1728640033816885600",
+  "parent": "328927458958424:1728636423333003200"
+},
+{
+  "cid": 1,
+  "aoid": "336552798610836:1728640033816997600",
+  "component_type": "Internal_Component",
+  "internal_component_type": "Sprite_Renderer",
+  "data": {
+    "texture": "maps/premade_trees/summer/large_tree_dark_green.png",
+    "depth_offset": -0.6000000238418579
+  }
+},
+{
+  "cid": 2,
+  "aoid": "411262131079745:1729972056816054500",
+  "component_type": "Mono_Component",
+  "mono_component_type": "Tree",
+  "data": {
+
+  }
+}

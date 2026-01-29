@@ -1,0 +1,32 @@
+002MURD_RC_car.png
+	size: 192, 496
+	filter: Linear, Linear
+images/Objects/remote_control_car/antennae
+	bounds: 4, 305, 87, 186
+	offsets: 4, 1, 92, 188
+images/Objects/remote_control_car/bumper
+	bounds: 4, 43, 67, 55
+	offsets: 1, 1, 69, 57
+images/Objects/remote_control_car/c4
+	bounds: 84, 124, 103, 53
+	offsets: 1, 1, 105, 55
+images/Objects/remote_control_car/camera
+	bounds: 4, 209, 102, 92
+	offsets: 1, 1, 104, 94
+images/Objects/remote_control_car/car_base
+	bounds: 95, 314, 177, 79
+	offsets: 1, 1, 179, 81
+	rotate: 90
+images/Objects/remote_control_car/tape
+	bounds: 4, 102, 76, 103
+	offsets: 1, 1, 78, 104
+images/Objects/remote_control_car/wheel
+	bounds: 84, 54, 77, 66
+	offsets: 1, 1, 79, 68
+images/Objects/remote_control_car/wheel_center
+	bounds: 75, 4, 46, 46
+	offsets: 1, 1, 48, 48
+images/Objects/remote_control_car/wings
+	bounds: 110, 181, 129, 71
+	offsets: 1, 1, 131, 73
+	rotate: 90

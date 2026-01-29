@@ -1,0 +1,197 @@
+{
+"skeleton": { "hash": "SPXYVAfNNjY", "spine": "4.0.64" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "trail1", "parent": "root", "x": -38.38, "y": -20.71 },
+	{ "name": "projectile", "parent": "root" },
+	{ "name": "trail2", "parent": "trail1", "length": 102.01, "rotation": -178.61, "x": -156.27, "y": 0.82 }
+],
+"slots": [
+	{ "name": "trail", "bone": "trail1" },
+	{ "name": "projectile", "bone": "projectile" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"projectile": {
+				"beehive_projectile/beehive": { "x": -4.93, "y": 36.69, "width": 298, "height": 375 },
+				"disco_ball_projectile/disco_ball1": { "x": 0.5, "y": 0.5, "width": 335, "height": 335 },
+				"disco_ball_projectile/disco_ball2": { "x": 0.5, "y": 0.5, "width": 335, "height": 335 },
+				"disco_ball_projectile/disco_ball3": { "x": 0.5, "y": 0.5, "width": 335, "height": 335 },
+				"pew_text_crewschia": { "x": 0.5, "y": 0.5, "width": 405, "height": 195 }
+			},
+			"trail": {
+				"beehive_projectile/honey_trail": {
+					"type": "mesh",
+					"uvs": [ 0.68681, 0, 0.39355, 0.06509, 0.06942, 0.28041, 0, 0.52397, 0, 0.764, 0.06942, 0.90519, 0.4178, 1, 0.77721, 1, 1, 0.80282, 1, 0.47016, 1, 0.05097, 0.18891, 0.60819, 0.51751, 0.54633 ],
+					"triangles": [ 12, 1, 0, 11, 2, 1, 12, 11, 1, 3, 2, 11, 4, 3, 11, 5, 4, 11, 6, 11, 12, 5, 11, 6, 6, 12, 7, 0, 10, 9, 12, 0, 9, 7, 12, 9, 8, 7, 9 ],
+					"vertices": [ 2, 1, -39.94, 119.43, 0.69576, 3, -119.16, -115.76, 0.30424, 2, 1, -150.25, 114.2, 0.14773, 3, -8.76, -113.2, 0.85227, 1, 3, 117.08, -77.18, 1, 1, 3, 149.3, -23.77, 1, 1, 3, 155.69, 31.79, 1, 1, 3, 133.73, 67.44, 1, 2, 1, -160.9, -103.56, 0.11302, 3, 7.16, 104.24, 0.88698, 2, 1, -27.39, -115.66, 0.76369, 3, -126.02, 119.57, 0.23631, 2, 1, 59.52, -77.41, 0.98999, 3, -213.83, 83.43, 0.01001, 1, 1, 66.52, -0.21, 1, 2, 1, 75.33, 97.06, 0.99765, 3, -233.86, -90.61, 0.00235, 1, 3, 81.54, 3.79, 1, 2, 1, -114.32, -1.64, 0.22023, 3, -41.87, 3.48, 0.77977 ],
+					"hull": 11
+				},
+				"disco_ball_projectile/disco_ball_trail": { "x": -140.91, "y": 19.89, "width": 484, "height": 288 }
+			}
+		}
+	}
+],
+"animations": {
+	"Beehive": {
+		"slots": {
+			"projectile": {
+				"attachment": [
+					{ "name": "beehive_projectile/beehive" }
+				]
+			},
+			"trail": {
+				"attachment": [
+					{ "name": "beehive_projectile/honey_trail" }
+				]
+			}
+		},
+		"bones": {
+			"projectile": {
+				"rotate": [
+					{},
+					{ "time": 0.2833, "value": -360 }
+				]
+			},
+			"root": {
+				"scale": [
+					{
+						"curve": [ 0.044, 1, 0.023, 1.081, 0.044, 1, 0.023, 0.903 ]
+					},
+					{
+						"time": 0.0667,
+						"x": 1.081,
+						"y": 0.903,
+						"curve": [ 0.114, 1.081, 0.108, 1, 0.114, 0.903, 0.108, 1 ]
+					},
+					{
+						"time": 0.1333,
+						"curve": [ 0.177, 1, 0.156, 1.081, 0.177, 1, 0.156, 0.903 ]
+					},
+					{
+						"time": 0.2,
+						"x": 1.081,
+						"y": 0.903,
+						"curve": [ 0.247, 1.081, 0.236, 1, 0.247, 0.903, 0.236, 1 ]
+					},
+					{ "time": 0.2833 }
+				]
+			},
+			"trail2": {
+				"rotate": [
+					{
+						"value": -9.08,
+						"curve": [ 0.044, -9.08, 0.022, 3.82 ]
+					},
+					{
+						"time": 0.0667,
+						"value": 3.82,
+						"curve": [ 0.117, 3.82, 0.122, -9.08 ]
+					},
+					{
+						"time": 0.15,
+						"value": -9.08,
+						"curve": [ 0.194, -9.08, 0.172, 2.44 ]
+					},
+					{
+						"time": 0.2167,
+						"value": 2.44,
+						"curve": [ 0.267, 2.44, 0.233, -9.08 ]
+					},
+					{ "time": 0.2833, "value": -9.08 }
+				]
+			}
+		}
+	},
+	"Disco": {
+		"slots": {
+			"projectile": {
+				"attachment": [
+					{ "name": "disco_ball_projectile/disco_ball1" },
+					{ "time": 0.0667, "name": "disco_ball_projectile/disco_ball2" },
+					{ "time": 0.1333, "name": "disco_ball_projectile/disco_ball3" },
+					{ "time": 0.2, "name": "disco_ball_projectile/disco_ball1" }
+				]
+			},
+			"trail": {
+				"attachment": [
+					{ "name": "disco_ball_projectile/disco_ball_trail" }
+				]
+			}
+		},
+		"bones": {
+			"trail1": {
+				"scalex": [
+					{ "value": 0.877 },
+					{ "time": 0.05 },
+					{ "time": 0.15, "value": 0.755 },
+					{ "time": 0.2, "value": 0.877 }
+				],
+				"scaley": [
+					{},
+					{ "time": 0.1, "value": 0.698 },
+					{ "time": 0.2 }
+				]
+			},
+			"projectile": {
+				"rotate": [
+					{ "value": -49.88 }
+				]
+			},
+			"root": {
+				"scale": [
+					{
+						"curve": [ 0.017, 1, 0.033, 1.262, 0.017, 1, 0.033, 0.821 ]
+					},
+					{
+						"time": 0.05,
+						"x": 1.262,
+						"y": 0.821,
+						"curve": [ 0.067, 1.262, 0.083, 1, 0.067, 0.821, 0.083, 1 ]
+					},
+					{
+						"time": 0.1,
+						"curve": [ 0.117, 1, 0.133, 1.262, 0.117, 1, 0.133, 0.821 ]
+					},
+					{
+						"time": 0.15,
+						"x": 1.262,
+						"y": 0.821,
+						"curve": [ 0.167, 1.262, 0.183, 1, 0.167, 0.821, 0.183, 1 ]
+					},
+					{ "time": 0.2 }
+				]
+			}
+		}
+	},
+	"Pew": {
+		"slots": {
+			"projectile": {
+				"attachment": [
+					{ "name": "pew_text_crewschia" }
+				]
+			}
+		},
+		"bones": {
+			"projectile": {
+				"scale": [
+					{
+						"x": 0.96,
+						"y": 1.051,
+						"curve": [ 0.033, 0.96, 0.067, 1.058, 0.033, 1.051, 0.067, 0.896 ]
+					},
+					{
+						"time": 0.1,
+						"x": 1.058,
+						"y": 0.896,
+						"curve": [ 0.133, 1.058, 0.167, 0.96, 0.133, 0.896, 0.167, 1.051 ]
+					},
+					{ "time": 0.2, "x": 0.96, "y": 1.051 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,21 @@
+projectile.png
+	size: 512, 512
+	filter: Linear, Linear
+	scale: 0.5
+beehive_projectile/beehive
+	bounds: 354, 141, 149, 188
+beehive_projectile/honey_trail
+	bounds: 215, 35, 187, 117
+	rotate: 180
+disco_ball_projectile/disco_ball1
+	bounds: 180, 161, 168, 168
+disco_ball_projectile/disco_ball2
+	bounds: 6, 185, 168, 168
+disco_ball_projectile/disco_ball3
+	bounds: 252, 335, 168, 168
+disco_ball_projectile/disco_ball_trail
+	bounds: 6, 359, 240, 144
+	offsets: 1, 0, 242, 144
+pew_text_crewschia
+	bounds: 6, 58, 203, 97
+	offsets: 0, 0, 203, 98

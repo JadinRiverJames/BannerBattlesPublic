@@ -1,0 +1,15 @@
+{
+    "project_id": "670751a7553a37412d333787",
+    "projects":
+    [
+        {
+            "name": "CTF",
+            "id": "670751a7553a37412d333787"
+        },
+	{
+            "name": "CTF Staging",
+            "id": "6729ebb49e04d8fcb9fdd0b6"
+        },
+
+    ]
+}

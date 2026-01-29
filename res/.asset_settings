@@ -1,0 +1,11 @@
+[
+    { id: "animations/player/playercharacter.png" texture: { resample_multiplier: 1.0 } },
+    { id: "AbilityIcons/*" texture: { resample_multiplier: 1.0 } },
+{ id: "ItemIcons/*" texture: { resample_multiplier: 1.0 } },
+{ id: "UI/*" texture: { resample_multiplier: 1.0 } },
+{ id: "BlueArrow.png" texture: { resample_multiplier: 1.0 } },
+{ id: "RedArrow.png" texture: { resample_multiplier: 1.0 } },
+{ id: "revolver_bullet.png" texture: { resample_multiplier: 1.0 } },
+{ id: "rocket_launcher_bullet.png" texture: { resample_multiplier: 1.0 } },
+{ id: "reticle.png" texture: { resample_multiplier: 1.0 } },
+]

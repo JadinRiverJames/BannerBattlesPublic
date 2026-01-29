@@ -1,0 +1,387 @@
+{
+"skeleton": { "hash": "OQGxNylx8mM", "spine": "4.0.64", "x": -129, "y": -27.73, "width": 260.39, "height": 231.91 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "images/Objects/remote_control_car/antennae", "parent": "root", "x": 0.68, "y": 0.42 },
+	{ "name": "images/Objects/remote_control_car/wheel", "parent": "images/Objects/remote_control_car/antennae", "x": -67.79, "y": 11.82 },
+	{ "name": "images/Objects/remote_control_car/wheel_center", "parent": "images/Objects/remote_control_car/wheel", "x": -6.17, "y": -1.25 },
+	{ "name": "images/Objects/remote_control_car/wheel2", "parent": "images/Objects/remote_control_car/antennae", "x": 45.52, "y": 5.85 },
+	{ "name": "images/Objects/remote_control_car/wheel_center2", "parent": "images/Objects/remote_control_car/wheel2", "x": -6.28, "y": -0.42 },
+	{ "name": "images/Objects/remote_control_car/camera", "parent": "images/Objects/remote_control_car/antennae", "x": 49.81, "y": 63.09 },
+	{ "name": "images/Objects/remote_control_car/bumper", "parent": "images/Objects/remote_control_car/antennae", "x": 91.77, "y": 8.15 },
+	{ "name": "images/Objects/remote_control_car/antennae3", "parent": "images/Objects/remote_control_car/antennae", "x": -20.53, "y": 39.85 },
+	{ "name": "images/Objects/remote_control_car/wings", "parent": "images/Objects/remote_control_car/antennae", "x": -45.58, "y": 39.85 },
+	{ "name": "images/Objects/remote_control_car/tape", "parent": "images/Objects/remote_control_car/antennae", "x": -4.53, "y": 48 },
+	{ "name": "images/Objects/remote_control_car/c4", "parent": "images/Objects/remote_control_car/antennae", "x": 4.83, "y": 73.05 },
+	{ "name": "images/Objects/remote_control_car/car_base", "parent": "images/Objects/remote_control_car/antennae", "x": 20.61, "y": 37.65 }
+],
+"slots": [
+	{ "name": "images/Objects/remote_control_car/wings", "bone": "images/Objects/remote_control_car/wings", "attachment": "images/Objects/remote_control_car/wings" },
+	{ "name": "images/Objects/remote_control_car/antennae", "bone": "images/Objects/remote_control_car/antennae3", "attachment": "images/Objects/remote_control_car/antennae" },
+	{ "name": "images/Objects/remote_control_car/car_base", "bone": "images/Objects/remote_control_car/car_base", "attachment": "images/Objects/remote_control_car/car_base" },
+	{ "name": "images/Objects/remote_control_car/c4", "bone": "images/Objects/remote_control_car/c4", "attachment": "images/Objects/remote_control_car/c4" },
+	{ "name": "images/Objects/remote_control_car/tape", "bone": "images/Objects/remote_control_car/tape", "attachment": "images/Objects/remote_control_car/tape" },
+	{ "name": "images/Objects/remote_control_car/camera", "bone": "images/Objects/remote_control_car/camera", "attachment": "images/Objects/remote_control_car/camera" },
+	{ "name": "images/Objects/remote_control_car/wheel", "bone": "images/Objects/remote_control_car/wheel", "attachment": "images/Objects/remote_control_car/wheel" },
+	{ "name": "images/Objects/remote_control_car/wheel_center", "bone": "images/Objects/remote_control_car/wheel_center", "attachment": "images/Objects/remote_control_car/wheel_center" },
+	{ "name": "images/Objects/remote_control_car/bumper", "bone": "images/Objects/remote_control_car/bumper", "attachment": "images/Objects/remote_control_car/bumper" },
+	{ "name": "images/Objects/remote_control_car/wheel2", "bone": "images/Objects/remote_control_car/wheel2", "attachment": "images/Objects/remote_control_car/wheel" },
+	{ "name": "images/Objects/remote_control_car/wheel_center2", "bone": "images/Objects/remote_control_car/wheel_center2", "attachment": "images/Objects/remote_control_car/wheel_center" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/Objects/remote_control_car/antennae": {
+				"images/Objects/remote_control_car/antennae": { "x": -20.12, "y": 69.91, "width": 92, "height": 188 }
+			},
+			"images/Objects/remote_control_car/bumper": {
+				"images/Objects/remote_control_car/bumper": { "x": 4.44, "y": 4.52, "width": 69, "height": 57 }
+			},
+			"images/Objects/remote_control_car/c4": {
+				"images/Objects/remote_control_car/c4": { "x": 9.53, "y": 6.68, "width": 105, "height": 55 }
+			},
+			"images/Objects/remote_control_car/camera": {
+				"images/Objects/remote_control_car/camera": { "x": 7.37, "y": 19.15, "width": 104, "height": 94 }
+			},
+			"images/Objects/remote_control_car/car_base": {
+				"images/Objects/remote_control_car/car_base": { "width": 179, "height": 81 }
+			},
+			"images/Objects/remote_control_car/tape": {
+				"images/Objects/remote_control_car/tape": { "x": 8.14, "y": 3.07, "width": 78, "height": 104 }
+			},
+			"images/Objects/remote_control_car/wheel": {
+				"images/Objects/remote_control_car/wheel": { "width": 79, "height": 68 }
+			},
+			"images/Objects/remote_control_car/wheel2": {
+				"images/Objects/remote_control_car/wheel": { "width": 79, "height": 68 }
+			},
+			"images/Objects/remote_control_car/wheel_center": {
+				"images/Objects/remote_control_car/wheel_center": { "x": 0.51, "y": 1.25, "width": 48, "height": 48 }
+			},
+			"images/Objects/remote_control_car/wheel_center2": {
+				"images/Objects/remote_control_car/wheel_center": { "x": 0.31, "y": 0.84, "width": 48, "height": 48 }
+			},
+			"images/Objects/remote_control_car/wings": {
+				"images/Objects/remote_control_car/wings": { "x": -18.6, "y": 14.95, "width": 131, "height": 73 }
+			}
+		}
+	}
+],
+"animations": {
+	"explodes": {
+		"slots": {
+			"images/Objects/remote_control_car/antennae": {
+				"rgba": [
+					{ "time": 0.5333, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff00" }
+				]
+			},
+			"images/Objects/remote_control_car/bumper": {
+				"rgba": [
+					{ "time": 0.5333, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff00" }
+				]
+			},
+			"images/Objects/remote_control_car/c4": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"images/Objects/remote_control_car/camera": {
+				"rgba": [
+					{ "time": 0.5333, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff00" }
+				]
+			},
+			"images/Objects/remote_control_car/car_base": {
+				"rgba": [
+					{ "time": 0.5333, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff00" }
+				]
+			},
+			"images/Objects/remote_control_car/tape": {
+				"rgba": [
+					{ "time": 0.5333, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff00" }
+				]
+			},
+			"images/Objects/remote_control_car/wheel": {
+				"rgba": [
+					{ "time": 0.5333, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff00" }
+				]
+			},
+			"images/Objects/remote_control_car/wheel2": {
+				"rgba": [
+					{ "time": 0.5333, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff00" }
+				]
+			},
+			"images/Objects/remote_control_car/wheel_center": {
+				"rgba": [
+					{ "time": 0.5333, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff00" }
+				]
+			},
+			"images/Objects/remote_control_car/wheel_center2": {
+				"rgba": [
+					{ "time": 0.5333, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff00" }
+				]
+			},
+			"images/Objects/remote_control_car/wings": {
+				"rgba": [
+					{ "time": 0.5333, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"images/Objects/remote_control_car/camera": {
+				"rotate": [
+					{},
+					{ "time": 0.7, "value": -239.19 }
+				],
+				"translatex": [
+					{},
+					{ "time": 0.35, "value": 96.65 },
+					{ "time": 0.7, "value": 175.66 }
+				],
+				"translatey": [
+					{
+						"curve": [ 0.054, 267.65, 0.189, 591.47 ]
+					},
+					{
+						"time": 0.35,
+						"value": 591.47,
+						"curve": [ 0.529, 591.47, 0.653, 75.1 ]
+					},
+					{ "time": 0.7, "value": -177.25 }
+				]
+			},
+			"images/Objects/remote_control_car/bumper": {
+				"rotate": [
+					{},
+					{ "time": 0.7, "value": -160.88 }
+				],
+				"translatex": [
+					{},
+					{ "time": 0.35, "value": 198.01 },
+					{ "time": 0.7, "value": 396.02 }
+				],
+				"translatey": [
+					{
+						"curve": [ 0.054, 267.65, 0.189, 689.35 ]
+					},
+					{
+						"time": 0.35,
+						"value": 689.35,
+						"curve": [ 0.529, 689.35, 0.653, 97.26 ]
+					},
+					{ "time": 0.7, "value": -155.1 }
+				]
+			},
+			"images/Objects/remote_control_car/antennae3": {
+				"rotate": [
+					{},
+					{ "time": 0.7, "value": 150.92 }
+				],
+				"translatex": [
+					{},
+					{ "time": 0.35, "value": -214.21 },
+					{ "time": 0.7, "value": -507.27 }
+				],
+				"translatey": [
+					{
+						"curve": [ 0.054, 267.65, 0.189, 624.77 ]
+					},
+					{
+						"time": 0.35,
+						"value": 624.77,
+						"curve": [ 0.529, 624.77, 0.653, 231.15 ]
+					},
+					{ "time": 0.7, "value": -21.21 }
+				]
+			},
+			"images/Objects/remote_control_car/wings": {
+				"rotate": [
+					{},
+					{ "time": 0.7, "value": 205.45 }
+				],
+				"translatex": [
+					{},
+					{ "time": 0.35, "value": -83.97 },
+					{ "time": 0.7, "value": -169.11 }
+				],
+				"translatey": [
+					{
+						"curve": [ 0.054, 267.65, 0.189, 574.22 ]
+					},
+					{
+						"time": 0.35,
+						"value": 574.22,
+						"curve": [ 0.529, 574.22, 0.653, 215.95 ]
+					},
+					{ "time": 0.7, "value": -36.4 }
+				]
+			},
+			"images/Objects/remote_control_car/tape": {
+				"rotate": [
+					{},
+					{ "time": 0.7, "value": -198.68 }
+				],
+				"translatex": [
+					{},
+					{ "time": 0.35, "value": 325.16 },
+					{ "time": 0.7, "value": 650.31 }
+				],
+				"translatey": [
+					{
+						"curve": [ 0.054, 267.65, 0.189, 581.41 ]
+					},
+					{
+						"time": 0.35,
+						"value": 581.41,
+						"curve": [ 0.529, 581.41, 0.653, 146.61 ]
+					},
+					{ "time": 0.7, "value": -105.74 }
+				]
+			},
+			"images/Objects/remote_control_car/wheel2": {
+				"rotate": [
+					{},
+					{ "time": 0.7, "value": -254.23 }
+				],
+				"translatex": [
+					{},
+					{ "time": 0.35, "value": 192.89 },
+					{ "time": 0.7, "value": 385.77 }
+				],
+				"translatey": [
+					{
+						"curve": [ 0.054, 267.65, 0.189, 757.27 ]
+					},
+					{
+						"time": 0.35,
+						"value": 757.27,
+						"curve": [ 0.529, 757.27, 0.653, 202.33 ]
+					},
+					{ "time": 0.7, "value": -50.02 }
+				]
+			},
+			"images/Objects/remote_control_car/wheel": {
+				"rotate": [
+					{},
+					{ "time": 0.7, "value": 278.65 }
+				],
+				"translatex": [
+					{},
+					{ "time": 0.35, "value": -169.84 },
+					{ "time": 0.7, "value": -339.69 }
+				],
+				"translatey": [
+					{
+						"curve": [ 0.054, 267.65, 0.189, 553.8 ]
+					},
+					{
+						"time": 0.35,
+						"value": 553.8,
+						"curve": [ 0.529, 553.8, 0.653, 190.4 ]
+					},
+					{ "time": 0.7, "value": -61.95 }
+				]
+			},
+			"images/Objects/remote_control_car/car_base": {
+				"rotate": [
+					{},
+					{ "time": 0.7, "value": 297.86 }
+				],
+				"translatex": [
+					{},
+					{ "time": 0.35, "value": -26.42 },
+					{ "time": 0.7, "value": -71.67 }
+				],
+				"translatey": [
+					{
+						"curve": [ 0.054, 267.65, 0.189, 741.14 ]
+					},
+					{
+						"time": 0.35,
+						"value": 741.14,
+						"curve": [ 0.529, 741.14, 0.653, 167.3 ]
+					},
+					{ "time": 0.7, "value": -85.06 }
+				]
+			}
+		}
+	},
+	"idle": {},
+	"moving": {
+		"bones": {
+			"images/Objects/remote_control_car/antennae": {
+				"scale": [
+					{},
+					{ "time": 0.1, "x": 1.032, "y": 0.98 },
+					{ "time": 0.2 }
+				]
+			},
+			"root": {
+				"shear": [
+					{ "y": 7.11 }
+				]
+			},
+			"images/Objects/remote_control_car/wheel_center": {
+				"rotate": [
+					{},
+					{ "time": 0.2, "value": -133.94 }
+				],
+				"translate": [
+					{},
+					{ "time": 0.2, "x": -0.91, "y": 2.72 }
+				]
+			},
+			"images/Objects/remote_control_car/wheel_center2": {
+				"rotate": [
+					{},
+					{ "time": 0.2, "value": -141.08 }
+				],
+				"translate": [
+					{},
+					{ "time": 0.2, "x": -0.42, "y": 1.67 }
+				]
+			},
+			"images/Objects/remote_control_car/antennae3": {
+				"rotate": [
+					{},
+					{ "time": 0.1, "value": 6.16 },
+					{ "time": 0.2 }
+				]
+			},
+			"images/Objects/remote_control_car/wings": {
+				"translate": [
+					{},
+					{ "time": 0.0667, "x": 0.47, "y": 0.78 },
+					{ "time": 0.1333, "x": -0.98, "y": -0.39 },
+					{ "time": 0.2 }
+				]
+			},
+			"images/Objects/remote_control_car/bumper": {
+				"translate": [
+					{},
+					{ "time": 0.0667, "x": -0.28, "y": -0.46 },
+					{ "time": 0.1333, "x": 0.42, "y": 0.69 },
+					{ "time": 0.2 }
+				]
+			},
+			"images/Objects/remote_control_car/camera": {
+				"rotate": [
+					{},
+					{ "time": 0.1, "value": 2.11 },
+					{ "time": 0.2 }
+				]
+			}
+		}
+	}
+}
+}

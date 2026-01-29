@@ -1,0 +1,35 @@
+{
+"skeleton": { "hash": "2+8SkJ4cx7g", "spine": "4.0.64", "x": -667.5, "y": -598.5, "width": 1335, "height": 1027 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "images/HealingFX_1", "parent": "root", "y": -85 }
+],
+"slots": [
+	{ "name": "images/HealingFX_1", "bone": "images/HealingFX_1", "attachment": "images/HealingFX_1" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/HealingFX_1": {
+				"images/HealingFX_1": { "width": 1335, "height": 1027 },
+				"images/HealingFX_2": { "y": -8.08, "width": 1335, "height": 1011 },
+				"images/HealingFX_3": { "width": 1335, "height": 1025 }
+			}
+		}
+	}
+],
+"animations": {
+	"heal": {
+		"slots": {
+			"images/HealingFX_1": {
+				"attachment": [
+					{ "time": 0.1, "name": "images/HealingFX_2" },
+					{ "time": 0.2, "name": "images/HealingFX_3" },
+					{ "time": 0.3, "name": "images/HealingFX_1" }
+				]
+			}
+		}
+	}
+}
+}

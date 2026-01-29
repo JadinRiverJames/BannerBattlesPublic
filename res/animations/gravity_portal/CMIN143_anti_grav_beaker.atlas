@@ -1,0 +1,47 @@
+CMIN143_anti_grav_beaker.png
+	size: 3564, 440
+	filter: Linear, Linear
+	scale: 0.5
+anti_grav_beaker/anti_grav_beaker
+	bounds: 3304, 343, 64, 94
+anti_grav_beaker/broken_beaker_shards/broken_beaker_shards_1
+	bounds: 3499, 412, 23, 25
+anti_grav_beaker/broken_beaker_shards/broken_beaker_shards_2
+	bounds: 3449, 408, 29, 24
+	rotate: 90
+anti_grav_beaker/broken_beaker_shards/broken_beaker_shards_3
+	bounds: 3525, 411, 26, 16
+	rotate: 90
+anti_grav_beaker/broken_beaker_shards/broken_beaker_shards_4
+	bounds: 3397, 401, 29, 36
+gravity_aura_assets/1
+	bounds: 2336, 3, 434, 326
+	rotate: 90
+gravity_aura_assets/2
+	bounds: 2987, 157, 280, 203
+	rotate: 90
+gravity_aura_assets/3
+	bounds: 3193, 279, 158, 108
+	rotate: 90
+gravity_aura_assets/4
+	bounds: 3, 47, 551, 390
+gravity_aura_assets/5
+	bounds: 1054, 63, 489, 374
+gravity_particles/gravity_particle_1
+	bounds: 3476, 406, 20, 31
+gravity_particles/gravity_particle_2
+	bounds: 3371, 371, 23, 66
+gravity_particles/gravity_particle_3
+	bounds: 3544, 421, 16, 16
+gravity_particles/gravity_particle_4
+	bounds: 3429, 378, 17, 59
+gravity_splash/hydro_dip_explosion_2
+	bounds: 2665, 47, 390, 319
+	rotate: 90
+gravity_splash/hydro_dip_explosion_3
+	bounds: 1993, 6, 431, 340
+	rotate: 90
+gravity_splash/hydro_dip_explosion_4
+	bounds: 1546, 49, 444, 388
+gravity_splash/hydro_dip_explosion_5
+	bounds: 557, 13, 494, 424
